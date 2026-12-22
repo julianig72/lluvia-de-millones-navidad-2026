@@ -657,7 +657,7 @@
       const colors = [[81, 169, 216], [66, 200, 187], [181, 214, 94], [248, 203, 85], [230, 108, 70]];
       for (let i = 0; i < field.length; i++) {
         if (field[i] < 120) continue;
-        const strength = Math.min(1, Math.log1p(field[i] / 6000) / Math.log1p(400000 / 6000));
+        const strength = Math.min(1, (field[i] / 600000) ** 0.7);
         const step = strength * (colors.length - 1);
         const lower = Math.min(colors.length - 2, Math.floor(step));
         const mix = step - lower;
