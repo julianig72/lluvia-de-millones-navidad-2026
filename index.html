@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark">
+  <meta name="color-scheme" content="light">
   <title>Lluvia de millones · Navidad 2026</title>
   <style>
     :root {
@@ -268,6 +268,86 @@
     .disclaimer b { color: #ffe3a0; }
     footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; margin-top: 16px; color: #8193a6; font-size: .72rem; }
 
+    /* A light, understated visual system for the published map. */
+    :root {
+      --ink: #1d1d1f;
+      --muted: #6e6e73;
+      --line: #e6e6eb;
+      --gold: #a56d13;
+      --first: #d3a03d;
+      --second: #418cba;
+      --fourth: #d17e58;
+      --fifth: #8c79b6;
+    }
+
+    body {
+      background: #f5f5f7;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: #0066cc; }
+    .shell { max-width: 1440px; padding-top: 56px; padding-bottom: 48px; }
+    .hero { padding: 10px 0 42px; }
+    .eyebrow { color: #6e6e73; font-weight: 650; letter-spacing: .1em; }
+    h1 { font-size: clamp(3rem, 6vw, 5.5rem); font-weight: 700; line-height: .96; }
+    .subtitle { color: #6e6e73; font-size: clamp(1rem, 1.4vw, 1.2rem); }
+    .badge { border-color: #e4e4e9; color: #515154; background: #fff; font-weight: 600; }
+    .rain { opacity: .35; }
+    .rain i { box-shadow: none; }
+    .stats { gap: 14px; margin: 0 0 20px; }
+    .stat, .panel {
+      border: 1px solid #e8e8ed;
+      border-radius: 22px;
+      background: #fff;
+      box-shadow: 0 8px 28px rgba(0, 0, 0, .035);
+    }
+    .stat { padding: 21px 23px; }
+    .stat strong { color: var(--ink); font-size: 1.8rem; letter-spacing: -.04em; }
+    .stat span { display: block; margin-top: 4px; }
+    .layout { gap: 18px; }
+    .panel { padding: 22px; }
+    .panel-head { margin-bottom: 12px; }
+    h2 { font-size: 1.25rem; font-weight: 650; letter-spacing: -.035em; }
+    select, .source-link {
+      border-color: #dedee3;
+      border-radius: 11px;
+      color: #1d1d1f;
+      background: #f5f5f7;
+    }
+    .source-link { color: #0066cc; font-weight: 600; }
+    select:focus-visible, .source-link:focus-visible, summary:focus-visible, .marker:focus-visible {
+      outline: 3px solid #0071e3;
+      outline-offset: 3px;
+    }
+    .map-wrap { margin-top: 0; border-radius: 16px; background: #f5f7f9; }
+    .map-land { fill: #e1e7eb; stroke: #b6c1ca; stroke-width: 1.5; }
+    .inset-label { fill: #6e6e73; font-size: 10px; }
+    .marker-halo { opacity: .12; }
+    .marker-core { fill-opacity: .84; stroke: #fff; stroke-width: 1.5; filter: none; }
+    .map-tip {
+      border: 1px solid #e2e2e7;
+      border-radius: 14px;
+      color: #1d1d1f;
+      background: rgba(255, 255, 255, .97);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, .12);
+    }
+    .map-tip strong { color: #1d1d1f; }
+    .map-tip span { color: #515154; }
+    .legend { margin-top: 14px; color: #515154; }
+    .map-note { line-height: 1.55; }
+    .results { gap: 0; }
+    .prize { padding: 17px 2px; border: 0; border-bottom: 1px solid #e8e8ed; border-radius: 0; background: transparent; }
+    .prize:last-child { border-bottom: 0; }
+    .prize-title { font-weight: 650; letter-spacing: .05em; }
+    .prize-number { font-weight: 700; letter-spacing: .03em; }
+    .prize-count, .prize-provinces, .localities p { color: #6e6e73; }
+    .pending { color: #946200; }
+    .localities { color: #0066cc; }
+    .localities summary { font-weight: 600; }
+    .disclaimer { margin-top: 20px; padding: 17px 20px; border-color: #e8e8ed; border-radius: 18px; color: #6e6e73; background: #fff; }
+    .disclaimer b { color: #1d1d1f; }
+    footer { color: #86868b; }
+
     @media (max-width: 920px) {
       .layout { grid-template-columns: 1fr; }
       .results { max-height: 440px; }
@@ -495,7 +575,7 @@
       { number: "42599", category: "Quinto", label: "5.º premio", provinces: ["cuenca", "toledo"], locations: "Cuenca|Talavera de la Reina" }
     ];
 
-    const colors = { Gordo: "#ffd166", Segundo: "#6ee7d2", Cuarto: "#ff9f68", Quinto: "#e49bff" };
+    const colors = { Gordo: "#d3a03d", Segundo: "#418cba", Cuarto: "#d17e58", Quinto: "#8c79b6" };
     const prizePerDecimo = { Gordo: 400000, Segundo: 125000, Cuarto: 20000, Quinto: 6000 };
     const svgNS = "http://www.w3.org/2000/svg";
     const map = document.getElementById("map");
