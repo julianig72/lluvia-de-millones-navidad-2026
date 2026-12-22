@@ -771,7 +771,7 @@
       const width = 760, height = 510;
       const field = new Float32Array(width * height);
       for (const { x, y, amount } of points) {
-        const sigma = 7 + 16 * Math.min(1, amount / 200000000) ** 0.4;
+        const sigma = (7 + 16 * Math.min(1, amount / 200000000) ** 0.4) * Math.SQRT1_2;
         const radius = Math.ceil(sigma * 4.2);
         const left = Math.max(0, Math.floor(x - radius)), right = Math.min(width - 1, Math.ceil(x + radius));
         const top = Math.max(0, Math.floor(y - radius)), bottom = Math.min(height - 1, Math.ceil(y + radius));
