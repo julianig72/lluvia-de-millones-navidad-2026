@@ -400,6 +400,7 @@
             <option value="all">Todos los premios</option>
             <option value="Gordo">El Gordo</option>
             <option value="Segundo">Segundo premio</option>
+            <option value="Tercero">Tercer premio</option>
             <option value="Cuarto">Cuartos premios</option>
             <option value="Quinto">Quintos premios</option>
           </select>
@@ -437,11 +438,11 @@
 
     <div class="disclaimer">
       <span aria-hidden="true">ⓘ</span>
-      <div><b>Cómo leer el mapa:</b> los puntos se colocan en el centro aproximado de cada localidad, no en la dirección exacta de la administración. Las manchas son una representación visual suavizada, no un reparto geográfico exacto. Los importes suponen un décimo por número y localidad; el total vendido no está publicado y puede ser mayor. El tercer premio aún aparece sin número en la página oficial. Este HTML es una captura y no se sincroniza automáticamente; abre SELAE para consultar cambios posteriores.</div>
+      <div><b>Cómo leer el mapa:</b> los puntos se colocan en el centro aproximado de cada localidad, no en la dirección exacta de la administración. Las manchas son una representación visual suavizada, no un reparto geográfico exacto. Los importes suponen un décimo por número y localidad; el total vendido no está publicado y puede ser mayor. Este HTML es una captura y no se sincroniza automáticamente; abre SELAE para consultar cambios posteriores.</div>
     </div>
 
     <footer>
-      <span>Fuente de resultados y reparto: <a href="https://www.loteriasyapuestas.es/es/loteria-nacional" target="_blank" rel="noopener noreferrer">SELAE</a> · consulta del 22/12/2026; resultados provisionales.</span>
+      <span>Fuente de resultados y reparto: <a href="https://www.loteriasyapuestas.es/es/loteria-nacional" target="_blank" rel="noopener noreferrer">SELAE</a> · consulta del 22/12/2026 a las 13:01 (hora peninsular); resultados provisionales.</span>
       <span>Contorno de España: Natural Earth, escala 1:50m · datos de dominio público.</span>
     </footer>
   </main>
@@ -563,7 +564,7 @@
     const prizes = [
       { number: "11076", category: "Gordo", label: "1.er premio · El Gordo", provinces: ["burgos", "cadiz", "malaga", "caceres"], locations: "Aranda de Duero|Cádiz|Málaga|Plasencia" },
       { number: "41078", category: "Segundo", label: "2.º premio", provinces: ["albacete", "tenerife", "lleida", "alicante", "almeria", "asturias", "badajoz", "barcelona", "caceres", "cadiz", "cantabria", "ciudadreal", "coruna", "girona", "lugo", "madrid", "malaga", "murcia", "ourense", "pontevedra", "salamanca", "sevilla", "soria", "tarragona", "toledo", "valencia", "valladolid", "vizcaya", "zamora", "zaragoza"], locations: "Caudete|Tejina|Sort|La Roda|Santa Pola|Dénia|Almería|Adra|Huércal-Overa|Gijón|Lugones|Pravia|Badajoz|Esplugues de Llobregat|Barcelona|Calella|Badalona|Cornellà de Llobregat|Plasencia|Barbate|Medina Sidonia|Muriedas|Santander|Socuéllamos|Valdepeñas|A Coruña|Salt|Foz|Valdemoro|Majadahonda|Madrid|Getafe|Ronda|Málaga|Molina de Segura|San Pedro del Pinatar|Ourense|Vigo|Salamanca|Morón de la Frontera|San Esteban de Gormaz|Soria|Constantí|El Vendrell|Santa Bàrbara|Sant Carles de la Ràpita|Toledo|Manises|Valladolid|Bilbao|Santurtzi|Benavente|Zaragoza|Santa Cruz de la Zarza|Sagunto|L'Hospitalet de Llobregat" },
-      { number: "-----", category: "Tercero", label: "3.er premio", provinces: [], pending: true },
+      { number: "65539", category: "Tercero", label: "3.er premio", provinces: ["zamora"], locations: "Benavente" },
       { number: "83256", category: "Cuarto", label: "4.º premio", provinces: ["cadiz", "cantabria", "murcia", "coruna", "madrid", "toledo", "valencia", "alicante"], locations: "El Puerto de Santa María|Santoña|Murcia|A Coruña|Madrid|Toledo|Alfara del Patriarca|Elche|Orihuela" },
       { number: "63042", category: "Cuarto", label: "4.º premio", provinces: ["asturias", "cantabria", "granada", "madrid", "albacete", "malaga", "valencia", "ourense", "murcia"], locations: "Nava|Los Corrales de Buelna|Dúrcal|Getafe|Madrid|La Roda|Móstoles|Las Lagunas|Alaquàs|Ourense|Sedaví|Lorca|Xinzo de Limia" },
       { number: "46081", category: "Quinto", label: "5.º premio", provinces: ["madrid", "cadiz", "larioja", "barcelona", "valencia", "zaragoza"], locations: "Madrid|Jerez de la Frontera|Logroño|Barcelona|Manises|Zaragoza" },
@@ -576,7 +577,7 @@
       { number: "42599", category: "Quinto", label: "5.º premio", provinces: ["cuenca", "toledo"], locations: "Cuenca|Talavera de la Reina" }
     ];
 
-    const prizePerDecimo = { Gordo: 400000, Segundo: 125000, Cuarto: 20000, Quinto: 6000 };
+    const prizePerDecimo = { Gordo: 400000, Segundo: 125000, Tercero: 50000, Cuarto: 20000, Quinto: 6000 };
     const svgNS = "http://www.w3.org/2000/svg";
     const map = document.getElementById("map");
     const markers = document.getElementById("markers");
