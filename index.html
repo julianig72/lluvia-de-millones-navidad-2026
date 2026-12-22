@@ -406,6 +406,12 @@
     .legend { margin-top: 17px; color: #e7eff1; font-size: .75rem; align-items: center; }
     .heat-scale { width: min(230px, 45vw); background: linear-gradient(90deg, #5688db, #43c4dd, #50c78e, #f3df63, #f39046, #eb5852, #cc3c6d); }
     .map-note { color: #bdcdd1; line-height: 1.6; }
+    .map-status { margin: 0 0 14px; color: #d3e2e8; font-size: .78rem; }
+    .map-status[role="alert"] { color: #ffb9ad; }
+    .scale-labels { display: flex; width: 100%; justify-content: space-between; gap: 8px; color: #bdcdd1; font-variant-numeric: tabular-nums; }
+    .heat-scale { flex: 1; width: auto; }
+    .map-tip { pointer-events: auto; max-height: 300px; overflow: auto; }
+    .map-tip small { display: block; margin-top: 8px; color: #6e6e73; }
     .results { max-height: 650px; }
     .prize-number { letter-spacing: -.02em; }
     .source-link { white-space: nowrap; border: 0; background: transparent; padding-right: 0; }
@@ -447,14 +453,14 @@
         <h1>Lluvia de millones.</h1>
         <p class="subtitle">Los premios de Navidad, vistos como nunca.<br>Explora dónde ha caído la suerte.</p>
       </div>
-      <span class="badge">SELAE · datos provisionales</span>
+      <span class="badge">SELAE + DatosRTVE · consignación</span>
       <div class="rain" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
     </header>
 
     <section class="stats" aria-label="Resumen del sorteo">
       <div class="stat"><strong id="provinceCount">—</strong><span>provincias con premios publicados</span></div>
       <div class="stat"><strong id="numberCount">—</strong><span>números premiados con reparto localizado</span></div>
-      <div class="stat"><strong id="pendingCount">—</strong><span>premios mayores pendientes de resultado</span></div>
+      <div class="stat"><strong id="decimoCount">—</strong><span>décimos consignados de los 13 números</span></div>
     </section>
 
     <div class="layout">
@@ -470,6 +476,7 @@
             <option value="Quinto">Quintos premios</option>
           </select>
         </div>
+        <p class="map-status" id="mapStatus" role="status">Cargando cantidades consignadas por población…</p>
         <div class="map-wrap" id="mapWrap">
           <svg id="map" viewBox="0 0 760 510" role="img" aria-label="Mapa de España con localidades que recibieron premios">
             <defs>
@@ -493,10 +500,11 @@
           </svg>
           <div class="map-tip" id="tip" role="status"></div>
         </div>
-        <div class="legend" aria-label="Intensidad relativa estimada: de baja a alta">
-          <span>Intensidad estimada</span><span>Baja</span><span class="heat-scale" aria-hidden="true"></span><span>Alta</span>
+        <div class="legend" aria-label="Importe potencial acumulado: de 6.000 euros a 600 millones o más">
+          <span>Menor importe</span><span class="heat-scale" aria-hidden="true"></span><span>Mayor importe</span>
+          <div class="scale-labels"><span>6.000 €</span><span>600.000 €</span><span>20 M€</span><span>600 M€+</span></div>
         </div>
-        <p class="map-note">El color representa una intensidad relativa suavizada que suma los importes estimados de localidades cercanas. Los puntos marcan localidades y su área es proporcional al importe estimado. Se supone un décimo por número y localidad; SELAE no publica aquí el número de décimos vendidos.</p>
+        <p class="map-note">Intensidad = suma de décimos consignados × premio por décimo de cada número. Más décimos o premios de mayor importe generan más intensidad. Las zonas cercanas se acumulan visualmente. Las cantidades son potenciales: no descuentan devoluciones ni acreditan ventas efectivas.</p>
       </section>
 
       <aside class="panel" aria-labelledby="results-title">
@@ -510,12 +518,13 @@
 
     <div class="disclaimer">
       <span aria-hidden="true">ⓘ</span>
-      <div><b>Cómo leer el mapa:</b> los puntos se colocan en el centro aproximado de cada localidad, no en la dirección exacta de la administración. Las manchas son una representación visual suavizada, no un reparto geográfico exacto. Los importes suponen un décimo por número y localidad; el total vendido no está publicado y puede ser mayor. Este HTML es una captura y no se sincroniza automáticamente; abre SELAE para consultar cambios posteriores.</div>
+      <div><b>Cómo leer el mapa:</b> se suman los décimos consignados por las administraciones de cada población para los 13 premios mayores, no la pedrea ni los reintegros. Una serie equivale a 10 décimos. Consignados no significa vendidos: pueden existir devoluciones. Se muestra el lugar de distribución, no la residencia de los ganadores. Las manchas son una representación suavizada, no un reparto geográfico exacto. Esta web es una captura y no se sincroniza automáticamente.</div>
     </div>
 
     <footer>
       <span>Fuente de resultados y reparto: <a href="https://www.loteriasyapuestas.es/es/loteria-nacional" target="_blank" rel="noopener noreferrer">SELAE</a> · consulta del 22/12/2026 a las 13:01 (hora peninsular); resultados provisionales.</span>
       <span>Mapa y límites provinciales: Natural Earth · datos de dominio público.</span>
+      <span>Cantidades: <a href="https://www.rtve.es/datos-repo/loteria-navidad/2026/mapa_loteria_navidad_2026.csv" target="_blank" rel="noopener noreferrer">DatosRTVE · series consignadas</a> · <a href="https://www.rtve.es/rtve/20261222/mapa-loteria-navidad-2026-donde-tocado/17358169.shtml" target="_blank" rel="noopener noreferrer">metodología</a> · <span id="countsUpdated">captura del 22/12/2026</span>.</span>
     </footer>
   </main>
 
@@ -666,19 +675,67 @@
         if (!provinceResults.has(id)) provinceResults.set(id, []);
         provinceResults.get(id).push(prize);
       }
-      if (prize.pending) continue;
-      for (const name of prize.locations.split("|")) {
-        const key = normalizeLocation(name);
-        const coordinates = cityCoordinates[key];
-        if (!coordinates) {
-          missingCities.add(name);
-          continue;
-        }
-        if (!cityResults.has(key)) {
-          cityResults.set(key, { name, lat: coordinates[0], lon: coordinates[1], prizes: [] });
-        }
-        cityResults.get(key).prizes.push(prize);
+    }
+
+    async function loadConsignments() {
+      const response = await fetch("assets/prize-consignments.json");
+      if (!response.ok) throw new Error(`Cantidades no disponibles: HTTP ${response.status}`);
+      const dataset = await response.json();
+      if (dataset.basis !== "consigned" || !Array.isArray(dataset.records) || !dataset.records.length) {
+        throw new Error("Formato de consignaciones no válido");
       }
+      const aliases = {
+        "el puerto de santamaria": "el puerto de santa maria", "coruna a": "a coruna",
+        "roda la": "la roda", "guon": "gijon", "s esteban de gormaz": "san esteban de gormaz",
+        "sagunto sagunt": "sagunto", "pobra do caraminal a": "a pobra do caraminal",
+        "carballino o": "o carballino", "norias las": "las norias", "incio o": "o incio",
+        "san lorenzo del escorial": "san lorenzo de el escorial", "illa de arousa a": "a illa de arousa",
+        "esperanza la": "la esperanza", "alaguas": "alaquas"
+      };
+      const names = new Map(prizes.flatMap(p => p.locations.split("|").map(name => [normalizeLocation(name), name])));
+      const seen = new Set();
+      const cities = new Map();
+      for (const row of dataset.records) {
+        const prize = prizes.find(p => p.number === row.number);
+        const identity = `${row.number}:${row.outlet}`;
+        if (!prize || !Number.isSafeInteger(row.decimos) || row.decimos <= 0 ||
+            typeof row.locality !== "string" || typeof row.province !== "string" ||
+            !Number.isFinite(row.lat) || !Number.isFinite(row.lon) || seen.has(identity)) {
+          throw new Error("Consignación incompleta, duplicada o no válida");
+        }
+        seen.add(identity);
+        const normalized = normalizeLocation(row.locality);
+        const locality = aliases[normalized] || normalized;
+        const key = `${locality}:${normalizeLocation(row.province)}`;
+        if (!cities.has(key)) {
+          const coordinates = cityCoordinates[locality];
+          if (!coordinates) throw new Error(`Faltan coordenadas verificadas para ${row.locality}`);
+          cities.set(key, { name: names.get(locality) || row.locality, province: row.province,
+            lat: coordinates[0], lon: coordinates[1], prizes: [], decimosByNumber: {} });
+        }
+        const city = cities.get(key);
+        if (!city.decimosByNumber[row.number]) city.prizes.push(prize);
+        city.decimosByNumber[row.number] = (city.decimosByNumber[row.number] || 0) + row.decimos;
+      }
+      if (new Set(dataset.records.map(row => row.number)).size !== prizes.length) {
+        throw new Error("Faltan cantidades para alguno de los 13 premios");
+      }
+      cityResults.clear();
+      for (const [key, city] of cities) cityResults.set(key, city);
+      document.getElementById("mapStatus").textContent =
+        `${cities.size} poblaciones · ${dataset.records.length} registros de consignación · importes potenciales, no ventas confirmadas`;
+      document.getElementById("countsUpdated").textContent = `consulta del ${new Intl.DateTimeFormat("es-ES", {
+        dateStyle: "short", timeStyle: "short", timeZone: "Europe/Madrid"
+      }).format(new Date(dataset.retrievedAt))} (hora peninsular)`;
+    }
+
+    function cityTotals(city, matches) {
+      return matches.reduce((totals, prize) => {
+        const count = city.decimosByNumber[prize.number];
+        totals.decimos += count;
+        totals.amount += count * prizePerDecimo[prize.category];
+        return totals;
+      }, { decimos: 0, amount: 0 });
     }
 
     const xMain = lon => (lon + 10) / 15 * 720;
@@ -705,7 +762,8 @@
       const y = Math.max(12, clientY - bounds.top - 20);
       tip.style.left = `${Math.max(8, x)}px`;
       tip.style.top = `${y}px`;
-      tip.innerHTML = `<strong>${city.name}</strong><span>${new Intl.NumberFormat("es-ES", { style: "currency", currency: "EUR", maximumFractionDigits: 0 }).format(amount)} estimados · 1 décimo por número<br>${matches.map(p => `${p.label}: ${p.number}`).join("<br>")}</span>`;
+      const totals = cityTotals(city, matches);
+      tip.innerHTML = `<strong>${city.name}</strong><span>${new Intl.NumberFormat("es-ES", { style: "currency", currency: "EUR", maximumFractionDigits: 0 }).format(amount)} potenciales<br>${new Intl.NumberFormat("es-ES").format(totals.decimos)} décimos consignados · ${matches.length} números distintos<br>${matches.map(p => `${p.number}: ${city.decimosByNumber[p.number]} décimos · ${p.label}`).join("<br>")}</span><small>Consignación, no venta confirmada. Puede haber devoluciones.</small>`;
       tip.style.display = "block";
     }
 
@@ -713,7 +771,7 @@
       const width = 760, height = 510;
       const field = new Float32Array(width * height);
       for (const { x, y, amount } of points) {
-        const sigma = 7 + 8 * Math.min(1, amount / 400000) ** 0.4;
+        const sigma = 7 + 16 * Math.min(1, amount / 200000000) ** 0.4;
         const radius = Math.ceil(sigma * 4.2);
         const left = Math.max(0, Math.floor(x - radius)), right = Math.min(width - 1, Math.ceil(x + radius));
         const top = Math.max(0, Math.floor(y - radius)), bottom = Math.min(height - 1, Math.ceil(y + radius));
@@ -733,9 +791,9 @@
       const context = canvas.getContext("2d");
       const image = context.createImageData(width, height);
       const levels = [
-        [200, [86, 136, 219]], [1500, [67, 196, 221]], [6000, [80, 199, 142]],
-        [20000, [146, 207, 100]], [50000, [243, 223, 99]], [125000, [243, 144, 70]],
-        [300000, [235, 88, 82]], [500000, [204, 60, 109]]
+        [1000, [86, 136, 219]], [6000, [67, 196, 221]], [60000, [80, 199, 142]],
+        [600000, [146, 207, 100]], [6000000, [243, 223, 99]], [20000000, [243, 144, 70]],
+        [80000000, [235, 88, 82]], [600000000, [204, 60, 109]]
       ];
       for (let i = 0; i < field.length; i++) {
         if (field[i] < levels[0][0]) continue;
@@ -744,7 +802,7 @@
         for (let channel = 0; channel < 3; channel++) {
           image.data[i * 4 + channel] = levels[level][1][channel];
         }
-        image.data[i * 4 + 3] = 210 * Math.min(1, field[i] / 1400);
+        image.data[i * 4 + 3] = 210 * Math.min(1, field[i] / 6000);
       }
       context.putImageData(image, 0, 0);
       heatLayer.setAttribute("href", canvas.toDataURL());
@@ -760,14 +818,14 @@
         const shown = matches.filter(p => selected === "all" || p.category === selected);
         if (!shown.length) continue;
         const { x, y } = markerPosition(city);
-        const amount = shown.reduce((sum, p) => sum + prizePerDecimo[p.category], 0);
+        const { amount, decimos } = cityTotals(city, shown);
         heatPoints.push({ x, y, amount });
-        const radius = Math.sqrt(amount) * 0.012;
+        const radius = Math.sqrt(amount) * 0.0007;
         const group = document.createElementNS(svgNS, "g");
         group.setAttribute("class", "marker");
         group.setAttribute("tabindex", "0");
         group.setAttribute("role", "button");
-        group.setAttribute("aria-label", `${city.name}: ${new Intl.NumberFormat("es-ES").format(amount)} euros estimados, un décimo por número`);
+        group.setAttribute("aria-label", `${city.name}: ${new Intl.NumberFormat("es-ES").format(amount)} euros potenciales, ${decimos} décimos consignados, ${shown.length} números distintos`);
         group.innerHTML = `<circle class="marker-hit" cx="${x}" cy="${y}" r="${Math.max(7, radius)}"></circle><circle class="marker-core" cx="${x}" cy="${y}" r="${radius}"></circle>`;
         group.addEventListener("pointerenter", event => showTip(event, city, shown, amount));
         group.addEventListener("pointermove", event => showTip(event, city, shown, amount));
@@ -796,13 +854,19 @@
     function updateSummary() {
       document.getElementById("provinceCount").textContent = provinceResults.size;
       document.getElementById("numberCount").textContent = prizes.filter(p => !p.pending).length;
-      document.getElementById("pendingCount").textContent = prizes.filter(p => p.pending).length;
+      document.getElementById("decimoCount").textContent = new Intl.NumberFormat("es-ES").format(
+        [...cityResults.values()].reduce((sum, city) => sum + cityTotals(city, city.prizes).decimos, 0));
     }
 
     filter.addEventListener("change", () => { renderMap(); renderResults(); });
-    updateSummary();
-    renderMap();
     renderResults();
+    loadConsignments().then(() => { updateSummary(); renderMap(); }).catch(error => {
+      console.error("No se pudieron cargar las cantidades consignadas", error);
+      const status = document.getElementById("mapStatus");
+      status.setAttribute("role", "alert");
+      status.textContent = `No se puede calcular la intensidad: ${error.message}. Recarga la página para reintentar.`;
+      filter.disabled = true;
+    });
   </script>
 </body>
 </html>

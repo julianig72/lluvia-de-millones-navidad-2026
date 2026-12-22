@@ -1,0 +1,2538 @@
+{
+  "source": "https://www.rtve.es/datos-repo/loteria-navidad/2026/mapa_loteria_navidad_2026.csv",
+  "methodology": "https://www.rtve.es/rtve/20261222/mapa-loteria-navidad-2026-donde-tocado/17358169.shtml",
+  "retrievedAt": "2026-12-22T22:40:10+01:00",
+  "basis": "consigned",
+  "records": [
+    {
+      "number": "11076",
+      "locality": "ARANDA DE DUERO",
+      "province": "BURGOS",
+      "municipality": "Aranda de Duero",
+      "outlet": "18850",
+      "decimos": 2020,
+      "lat": 41.671118,
+      "lon": -3.688827
+    },
+    {
+      "number": "65539",
+      "locality": "BENAVENTE",
+      "province": "ZAMORA",
+      "municipality": "Benavente",
+      "outlet": "90905",
+      "decimos": 2050,
+      "lat": 42.003285,
+      "lon": -5.676847
+    },
+    {
+      "number": "41078",
+      "locality": "CAUDETE",
+      "province": "ALBACETE",
+      "municipality": "Caudete",
+      "outlet": "01595",
+      "decimos": 750,
+      "lat": 38.704754,
+      "lon": -0.987069
+    },
+    {
+      "number": "41078",
+      "locality": "TEJINA",
+      "province": "SANTA CRUZ DE TENERIFE",
+      "municipality": "San Cristóbal de La Laguna",
+      "outlet": "67440",
+      "decimos": 630,
+      "lat": 28.533555,
+      "lon": -16.362147
+    },
+    {
+      "number": "63042",
+      "locality": "NAVA",
+      "province": "ASTURIAS",
+      "municipality": "Nava",
+      "outlet": "35115",
+      "decimos": 1000,
+      "lat": 43.358403,
+      "lon": -5.507065
+    },
+    {
+      "number": "80438",
+      "locality": "BAZA",
+      "province": "GRANADA",
+      "municipality": "Baza",
+      "outlet": "36715",
+      "decimos": 2050,
+      "lat": 37.488611,
+      "lon": -2.775607
+    },
+    {
+      "number": "54028",
+      "locality": "RIPOLLET",
+      "province": "BARCELONA",
+      "municipality": "Ripollet",
+      "outlet": "12990",
+      "decimos": 2040,
+      "lat": 41.499808,
+      "lon": 2.157286
+    },
+    {
+      "number": "83256",
+      "locality": "EL PUERTO DE SANTAMARIA",
+      "province": "CÁDIZ",
+      "municipality": "El Puerto de Santa María",
+      "outlet": "21885",
+      "decimos": 610,
+      "lat": 36.599945,
+      "lon": -6.228328
+    },
+    {
+      "number": "83256",
+      "locality": "SANTOÑA",
+      "province": "CANTABRIA",
+      "municipality": "Santoña",
+      "outlet": "69540",
+      "decimos": 600,
+      "lat": 43.442455,
+      "lon": -3.455641
+    },
+    {
+      "number": "42599",
+      "locality": "CUENCA",
+      "province": "CUENCA",
+      "municipality": "Cuenca",
+      "outlet": "31650",
+      "decimos": 2000,
+      "lat": 40.070934,
+      "lon": -2.13679
+    },
+    {
+      "number": "83256",
+      "locality": "MURCIA",
+      "province": "MURCIA",
+      "municipality": "Murcia",
+      "outlet": "53245",
+      "decimos": 559,
+      "lat": 37.989185,
+      "lon": -1.132878
+    },
+    {
+      "number": "91256",
+      "locality": "ARROYO DE LA ENCOMIENDA",
+      "province": "VALLADOLID",
+      "municipality": "Arroyo de la Encomienda",
+      "outlet": "85385",
+      "decimos": 1768,
+      "lat": 41.629427,
+      "lon": -4.788071
+    },
+    {
+      "number": "63042",
+      "locality": "LOS CORRALES DE BUELNA",
+      "province": "CANTABRIA",
+      "municipality": "Los Corrales de Buelna",
+      "outlet": "69575",
+      "decimos": 450,
+      "lat": 43.258361,
+      "lon": -4.068188
+    },
+    {
+      "number": "63042",
+      "locality": "DÚRCAL",
+      "province": "GRANADA",
+      "municipality": "Dúrcal",
+      "outlet": "36510",
+      "decimos": 450,
+      "lat": 36.988522,
+      "lon": -3.567489
+    },
+    {
+      "number": "46081",
+      "locality": "MADRID",
+      "province": "MADRID",
+      "municipality": "Madrid",
+      "outlet": "96790",
+      "decimos": 1400,
+      "lat": 40.439388,
+      "lon": -3.652749
+    },
+    {
+      "number": "68127",
+      "locality": "OURENSE",
+      "province": "OURENSE",
+      "municipality": "Ourense",
+      "outlet": "56125",
+      "decimos": 1290,
+      "lat": 42.337205,
+      "lon": -7.864476
+    },
+    {
+      "number": "11076",
+      "locality": "CÁDIZ",
+      "province": "CÁDIZ",
+      "municipality": "Cádiz",
+      "outlet": "21260",
+      "decimos": 19,
+      "lat": 36.532545,
+      "lon": -6.296131
+    },
+    {
+      "number": "68127",
+      "locality": "MADRID",
+      "province": "MADRID",
+      "municipality": "Madrid",
+      "outlet": "97375",
+      "decimos": 760,
+      "lat": 40.363417,
+      "lon": -3.692701
+    },
+    {
+      "number": "11076",
+      "locality": "MÁLAGA",
+      "province": "MÁLAGA",
+      "municipality": "Málaga",
+      "outlet": "51590",
+      "decimos": 10,
+      "lat": 36.721505,
+      "lon": -4.421404
+    },
+    {
+      "number": "83256",
+      "locality": "CORUÑA (A)",
+      "province": "A CORUÑA",
+      "municipality": "La Coruña",
+      "outlet": "30015",
+      "decimos": 200,
+      "lat": 43.365791,
+      "lon": -8.406523
+    },
+    {
+      "number": "09445",
+      "locality": "BERRIZ",
+      "province": "BIZKAIA",
+      "municipality": "Berriz",
+      "outlet": "16420",
+      "decimos": 600,
+      "lat": 43.169101,
+      "lon": -2.574472
+    },
+    {
+      "number": "94529",
+      "locality": "GRANOLLERS",
+      "province": "BARCELONA",
+      "municipality": "Granollers",
+      "outlet": "13600",
+      "decimos": 550,
+      "lat": 41.616191,
+      "lon": 2.291676
+    },
+    {
+      "number": "94529",
+      "locality": "MADRID",
+      "province": "MADRID",
+      "municipality": "Madrid",
+      "outlet": "97345",
+      "decimos": 500,
+      "lat": 40.435319,
+      "lon": -3.714973
+    },
+    {
+      "number": "41078",
+      "locality": "SORT",
+      "province": "LLEIDA",
+      "municipality": "Sort",
+      "outlet": "46785",
+      "decimos": 20,
+      "lat": 42.413508,
+      "lon": 1.132441
+    },
+    {
+      "number": "09445",
+      "locality": "PLAYA HONDA",
+      "province": "LAS PALMAS",
+      "municipality": "San Bartolomé",
+      "outlet": "44855",
+      "decimos": 301,
+      "lat": 28.956783,
+      "lon": -13.586864
+    },
+    {
+      "number": "09445",
+      "locality": "PETRER",
+      "province": "ALICANTE",
+      "municipality": "Petrer",
+      "outlet": "03670",
+      "decimos": 300,
+      "lat": 38.480989,
+      "lon": -0.786166
+    },
+    {
+      "number": "09445",
+      "locality": "GIJÓN",
+      "province": "ASTURIAS",
+      "municipality": "Gijón/Xixón",
+      "outlet": "35540",
+      "decimos": 300,
+      "lat": 43.539374,
+      "lon": -5.695599
+    },
+    {
+      "number": "09445",
+      "locality": "ARANDA DE DUERO",
+      "province": "BURGOS",
+      "municipality": "Aranda de Duero",
+      "outlet": "18300",
+      "decimos": 300,
+      "lat": 41.671199,
+      "lon": -3.688917
+    },
+    {
+      "number": "46081",
+      "locality": "JEREZ DE LA FRONTERA",
+      "province": "CÁDIZ",
+      "municipality": "Jerez de la Frontera",
+      "outlet": "42515",
+      "decimos": 300,
+      "lat": 36.680682,
+      "lon": -6.138134
+    },
+    {
+      "number": "46081",
+      "locality": "LOGROÑO",
+      "province": "LA RIOJA",
+      "municipality": "Logroño",
+      "outlet": "48580",
+      "decimos": 300,
+      "lat": 42.452126,
+      "lon": -2.467096
+    },
+    {
+      "number": "91256",
+      "locality": "OURENSE",
+      "province": "OURENSE",
+      "municipality": "Ourense",
+      "outlet": "56005",
+      "decimos": 282,
+      "lat": 42.338836,
+      "lon": -7.864639
+    },
+    {
+      "number": "41078",
+      "locality": "RODA (LA)",
+      "province": "ALBACETE",
+      "municipality": "La Roda",
+      "outlet": "01680",
+      "decimos": 10,
+      "lat": 39.205493,
+      "lon": -2.158082
+    },
+    {
+      "number": "41078",
+      "locality": "DÉNIA",
+      "province": "ALICANTE",
+      "municipality": "Dénia",
+      "outlet": "03575",
+      "decimos": 10,
+      "lat": 38.840658,
+      "lon": 0.11015
+    },
+    {
+      "number": "41078",
+      "locality": "SANTA POLA",
+      "province": "ALICANTE",
+      "municipality": "Santa Pola",
+      "outlet": "32010",
+      "decimos": 10,
+      "lat": 38.192087,
+      "lon": -0.556202
+    },
+    {
+      "number": "41078",
+      "locality": "ADRA",
+      "province": "ALMERÍA",
+      "municipality": "Adra",
+      "outlet": "05380",
+      "decimos": 10,
+      "lat": 36.748177,
+      "lon": -3.018807
+    },
+    {
+      "number": "41078",
+      "locality": "ALMERÍA",
+      "province": "ALMERÍA",
+      "municipality": "Almería",
+      "outlet": "05210",
+      "decimos": 10,
+      "lat": 36.839175,
+      "lon": -2.46343
+    },
+    {
+      "number": "41078",
+      "locality": "HUÉRCAL-OVERA",
+      "province": "ALMERÍA",
+      "municipality": "Huércal-Overa",
+      "outlet": "05860",
+      "decimos": 10,
+      "lat": 37.391354,
+      "lon": -1.944138
+    },
+    {
+      "number": "41078",
+      "locality": "GUÓN",
+      "province": "ASTURIAS",
+      "municipality": "Gijón/Xixón",
+      "outlet": "35705",
+      "decimos": 10,
+      "lat": 43.539197,
+      "lon": -5.665879
+    },
+    {
+      "number": "41078",
+      "locality": "LUGONES",
+      "province": "ASTURIAS",
+      "municipality": "Siero",
+      "outlet": "57850",
+      "decimos": 10,
+      "lat": 43.400453,
+      "lon": -5.809755
+    },
+    {
+      "number": "41078",
+      "locality": "PRAVIA",
+      "province": "ASTURIAS",
+      "municipality": "Pravia",
+      "outlet": "57635",
+      "decimos": 10,
+      "lat": 43.490074,
+      "lon": -6.112429
+    },
+    {
+      "number": "41078",
+      "locality": "BADAJOZ",
+      "province": "BADAJOZ",
+      "municipality": "Badajoz",
+      "outlet": "08755",
+      "decimos": 10,
+      "lat": 38.878673,
+      "lon": -6.9694
+    },
+    {
+      "number": "41078",
+      "locality": "BADALONA",
+      "province": "BARCELONA",
+      "municipality": "Badalona",
+      "outlet": "15020",
+      "decimos": 10,
+      "lat": 41.444222,
+      "lon": 2.242187
+    },
+    {
+      "number": "41078",
+      "locality": "BARCELONA",
+      "province": "BARCELONA",
+      "municipality": "Barcelona",
+      "outlet": "10310",
+      "decimos": 10,
+      "lat": 41.405446,
+      "lon": 2.191356
+    },
+    {
+      "number": "41078",
+      "locality": "CALELLA",
+      "province": "BARCELONA",
+      "municipality": "Calella",
+      "outlet": "14600",
+      "decimos": 10,
+      "lat": 41.614506,
+      "lon": 2.662454
+    },
+    {
+      "number": "41078",
+      "locality": "CORNELLÀ DE LLOBREGAT",
+      "province": "BARCELONA",
+      "municipality": "Cornellà de Llobregat",
+      "outlet": "15955",
+      "decimos": 10,
+      "lat": 41.361382,
+      "lon": 2.083852
+    },
+    {
+      "number": "41078",
+      "locality": "ESPLUGUES DE LLOBREGAT",
+      "province": "BARCELONA",
+      "municipality": "Esplugues de Llobregat",
+      "outlet": "15500",
+      "decimos": 10,
+      "lat": 41.371582,
+      "lon": 2.085242
+    },
+    {
+      "number": "41078",
+      "locality": "BILBAO",
+      "province": "BIZKAIA",
+      "municipality": "Bilbao",
+      "outlet": "17730",
+      "decimos": 10,
+      "lat": 43.259527,
+      "lon": -2.922084
+    },
+    {
+      "number": "41078",
+      "locality": "BILBAO",
+      "province": "BIZKAIA",
+      "municipality": "Bilbao",
+      "outlet": "17790",
+      "decimos": 10,
+      "lat": 43.257733,
+      "lon": -2.924284
+    },
+    {
+      "number": "41078",
+      "locality": "BILBAO",
+      "province": "BIZKAIA",
+      "municipality": "Bilbao",
+      "outlet": "17565",
+      "decimos": 10,
+      "lat": 43.277079,
+      "lon": -2.960462
+    },
+    {
+      "number": "41078",
+      "locality": "SANTURTZI",
+      "province": "BIZKAIA",
+      "municipality": "Santurtzi",
+      "outlet": "17110",
+      "decimos": 10,
+      "lat": 43.328283,
+      "lon": -3.033747
+    },
+    {
+      "number": "41078",
+      "locality": "PLASENCIA",
+      "province": "CÁCERES",
+      "municipality": "Plasencia",
+      "outlet": "20545",
+      "decimos": 10,
+      "lat": 40.038326,
+      "lon": -6.078583
+    },
+    {
+      "number": "41078",
+      "locality": "BARBATE",
+      "province": "CÁDIZ",
+      "municipality": "Barbate",
+      "outlet": "21510",
+      "decimos": 10,
+      "lat": 36.190402,
+      "lon": -5.921028
+    },
+    {
+      "number": "41078",
+      "locality": "MEDINA SIDONIA",
+      "province": "CÁDIZ",
+      "municipality": "Medina-Sidonia",
+      "outlet": "21755",
+      "decimos": 10,
+      "lat": 36.456191,
+      "lon": -5.927517
+    },
+    {
+      "number": "41078",
+      "locality": "MURIEDAS",
+      "province": "CANTABRIA",
+      "municipality": "Camargo",
+      "outlet": "69720",
+      "decimos": 10,
+      "lat": 43.418133,
+      "lon": -3.843899
+    },
+    {
+      "number": "41078",
+      "locality": "SANTANDER",
+      "province": "CANTABRIA",
+      "municipality": "Santander",
+      "outlet": "69155",
+      "decimos": 10,
+      "lat": 43.461509,
+      "lon": -3.807843
+    },
+    {
+      "number": "41078",
+      "locality": "SOCUÉLLAMOS",
+      "province": "CIUDAD REAL",
+      "municipality": "Socuéllamos",
+      "outlet": "26535",
+      "decimos": 10,
+      "lat": 39.286806,
+      "lon": -2.793593
+    },
+    {
+      "number": "41078",
+      "locality": "VALDEPEÑAS",
+      "province": "CIUDAD REAL",
+      "municipality": "Valdepeñas",
+      "outlet": "26580",
+      "decimos": 10,
+      "lat": 38.763804,
+      "lon": -3.386916
+    },
+    {
+      "number": "41078",
+      "locality": "CORUÑA (A)",
+      "province": "A CORUÑA",
+      "municipality": "La Coruña",
+      "outlet": "30000",
+      "decimos": 10,
+      "lat": 43.36629,
+      "lon": -8.406325
+    },
+    {
+      "number": "41078",
+      "locality": "CORUÑA (A)",
+      "province": "A CORUÑA",
+      "municipality": "La Coruña",
+      "outlet": "29985",
+      "decimos": 10,
+      "lat": 43.369119,
+      "lon": -8.402426
+    },
+    {
+      "number": "41078",
+      "locality": "SALT",
+      "province": "GIRONA",
+      "municipality": "Salt",
+      "outlet": "33760",
+      "decimos": 10,
+      "lat": 41.966985,
+      "lon": 2.782121
+    },
+    {
+      "number": "41078",
+      "locality": "FOZ",
+      "province": "LUGO",
+      "municipality": "Foz",
+      "outlet": "49160",
+      "decimos": 10,
+      "lat": 43.567134,
+      "lon": -7.259907
+    },
+    {
+      "number": "41078",
+      "locality": "GETAFE",
+      "province": "MADRID",
+      "municipality": "Getafe",
+      "outlet": "98755",
+      "decimos": 10,
+      "lat": 40.309677,
+      "lon": -3.728646
+    },
+    {
+      "number": "41078",
+      "locality": "MADRID",
+      "province": "MADRID",
+      "municipality": "Madrid",
+      "outlet": "95645",
+      "decimos": 10,
+      "lat": 40.392575,
+      "lon": -3.654647
+    },
+    {
+      "number": "41078",
+      "locality": "MADRID",
+      "province": "MADRID",
+      "municipality": "Madrid",
+      "outlet": "97310",
+      "decimos": 10,
+      "lat": 40.418855,
+      "lon": -3.704807
+    },
+    {
+      "number": "41078",
+      "locality": "MADRID",
+      "province": "MADRID",
+      "municipality": "Madrid",
+      "outlet": "94365",
+      "decimos": 10,
+      "lat": 40.434545,
+      "lon": -3.719369
+    },
+    {
+      "number": "41078",
+      "locality": "MADRID",
+      "province": "MADRID",
+      "municipality": "Madrid",
+      "outlet": "95415",
+      "decimos": 10,
+      "lat": 40.37118,
+      "lon": -3.610478
+    },
+    {
+      "number": "41078",
+      "locality": "MADRID",
+      "province": "MADRID",
+      "municipality": "Madrid",
+      "outlet": "95375",
+      "decimos": 10,
+      "lat": 40.422844,
+      "lon": -3.675492
+    },
+    {
+      "number": "41078",
+      "locality": "MADRID",
+      "province": "MADRID",
+      "municipality": "Madrid",
+      "outlet": "94610",
+      "decimos": 10,
+      "lat": 40.412143,
+      "lon": -3.719715
+    },
+    {
+      "number": "41078",
+      "locality": "MADRID",
+      "province": "MADRID",
+      "municipality": "Madrid",
+      "outlet": "97805",
+      "decimos": 10,
+      "lat": 40.418775,
+      "lon": -3.697445
+    },
+    {
+      "number": "41078",
+      "locality": "MAJADAHONDA",
+      "province": "MADRID",
+      "municipality": "Majadahonda",
+      "outlet": "99085",
+      "decimos": 10,
+      "lat": 40.474064,
+      "lon": -3.871593
+    },
+    {
+      "number": "41078",
+      "locality": "VALDEMORO",
+      "province": "MADRID",
+      "municipality": "Valdemoro",
+      "outlet": "98885",
+      "decimos": 10,
+      "lat": 40.193118,
+      "lon": -3.68956
+    },
+    {
+      "number": "41078",
+      "locality": "MÁLAGA",
+      "province": "MÁLAGA",
+      "municipality": "Málaga",
+      "outlet": "51590",
+      "decimos": 10,
+      "lat": 36.721505,
+      "lon": -4.421404
+    },
+    {
+      "number": "41078",
+      "locality": "RONDA",
+      "province": "MÁLAGA",
+      "municipality": "Ronda",
+      "outlet": "50250",
+      "decimos": 10,
+      "lat": 36.743772,
+      "lon": -5.166112
+    },
+    {
+      "number": "41078",
+      "locality": "MOLINA DE SEGURA",
+      "province": "MURCIA",
+      "municipality": "Molina de Segura",
+      "outlet": "53840",
+      "decimos": 10,
+      "lat": 38.05735,
+      "lon": -1.213813
+    },
+    {
+      "number": "41078",
+      "locality": "SAN PEDRO DEL PINATAR",
+      "province": "MURCIA",
+      "municipality": "San Pedro del Pinatar",
+      "outlet": "53945",
+      "decimos": 10,
+      "lat": 37.833812,
+      "lon": -0.792306
+    },
+    {
+      "number": "41078",
+      "locality": "OURENSE",
+      "province": "OURENSE",
+      "municipality": "Ourense",
+      "outlet": "56005",
+      "decimos": 10,
+      "lat": 42.338836,
+      "lon": -7.864639
+    },
+    {
+      "number": "41078",
+      "locality": "VIGO",
+      "province": "PONTEVEDRA",
+      "municipality": "Vigo",
+      "outlet": "88535",
+      "decimos": 10,
+      "lat": 42.228438,
+      "lon": -8.732095
+    },
+    {
+      "number": "41078",
+      "locality": "SALAMANCA",
+      "province": "SALAMANCA",
+      "municipality": "Salamanca",
+      "outlet": "64915",
+      "decimos": 10,
+      "lat": 40.970675,
+      "lon": -5.643673
+    },
+    {
+      "number": "41078",
+      "locality": "MORÓN DE LA FRONTERA",
+      "province": "SEVILLA",
+      "municipality": "Morón de la Frontera",
+      "outlet": "73135",
+      "decimos": 10,
+      "lat": 37.123856,
+      "lon": -5.462507
+    },
+    {
+      "number": "41078",
+      "locality": "S. ESTEBAN DE GORMAZ",
+      "province": "SORIA",
+      "municipality": "San Esteban de Gormaz",
+      "outlet": "74260",
+      "decimos": 10,
+      "lat": 41.573281,
+      "lon": -3.202733
+    },
+    {
+      "number": "41078",
+      "locality": "SORIA",
+      "province": "SORIA",
+      "municipality": "Soria",
+      "outlet": "74085",
+      "decimos": 10,
+      "lat": 41.764885,
+      "lon": -2.465797
+    },
+    {
+      "number": "41078",
+      "locality": "CONSTANTÍ",
+      "province": "TARRAGONA",
+      "municipality": "Constantí",
+      "outlet": "75905",
+      "decimos": 10,
+      "lat": 41.153254,
+      "lon": 1.213345
+    },
+    {
+      "number": "41078",
+      "locality": "EL VENDRELL",
+      "province": "TARRAGONA",
+      "municipality": "el Vendrell",
+      "outlet": "75915",
+      "decimos": 10,
+      "lat": 41.220893,
+      "lon": 1.53532
+    },
+    {
+      "number": "41078",
+      "locality": "SANT CARLES DE LA RÁPITA",
+      "province": "TARRAGONA",
+      "municipality": "Sant Carles de la Ràpita",
+      "outlet": "75870",
+      "decimos": 10,
+      "lat": 40.620245,
+      "lon": 0.59339
+    },
+    {
+      "number": "41078",
+      "locality": "SANTA BÁRBARA",
+      "province": "TARRAGONA",
+      "municipality": "Santa Bàrbara",
+      "outlet": "75860",
+      "decimos": 10,
+      "lat": 40.715168,
+      "lon": 0.492624
+    },
+    {
+      "number": "41078",
+      "locality": "TOLEDO",
+      "province": "TOLEDO",
+      "municipality": "Toledo",
+      "outlet": "78825",
+      "decimos": 10,
+      "lat": 39.858925,
+      "lon": -4.022847
+    },
+    {
+      "number": "41078",
+      "locality": "MANISES",
+      "province": "VALENCIA",
+      "municipality": "Manises",
+      "outlet": "81980",
+      "decimos": 10,
+      "lat": 39.489929,
+      "lon": -0.456261
+    },
+    {
+      "number": "41078",
+      "locality": "VALLADOLID",
+      "province": "VALLADOLID",
+      "municipality": "Valladolid",
+      "outlet": "85930",
+      "decimos": 10,
+      "lat": 41.649751,
+      "lon": -4.729104
+    },
+    {
+      "number": "41078",
+      "locality": "VALLADOLID",
+      "province": "VALLADOLID",
+      "municipality": "Valladolid",
+      "outlet": "85505",
+      "decimos": 10,
+      "lat": 41.645113,
+      "lon": -4.711992
+    },
+    {
+      "number": "41078",
+      "locality": "BENAVENTE",
+      "province": "ZAMORA",
+      "municipality": "Benavente",
+      "outlet": "90955",
+      "decimos": 10,
+      "lat": 41.999409,
+      "lon": -5.676113
+    },
+    {
+      "number": "41078",
+      "locality": "ZARAGOZA",
+      "province": "ZARAGOZA",
+      "municipality": "Zaragoza",
+      "outlet": "93735",
+      "decimos": 10,
+      "lat": 41.654602,
+      "lon": -0.880563
+    },
+    {
+      "number": "41078",
+      "locality": "ZARAGOZA",
+      "province": "ZARAGOZA",
+      "municipality": "Zaragoza",
+      "outlet": "92085",
+      "decimos": 10,
+      "lat": 41.661562,
+      "lon": -0.873359
+    },
+    {
+      "number": "41078",
+      "locality": "ZARAGOZA",
+      "province": "ZARAGOZA",
+      "municipality": "Zaragoza",
+      "outlet": "93770",
+      "decimos": 10,
+      "lat": 41.650811,
+      "lon": -0.880488
+    },
+    {
+      "number": "94529",
+      "locality": "MURCIA",
+      "province": "MURCIA",
+      "municipality": "Murcia",
+      "outlet": "53275",
+      "decimos": 200,
+      "lat": 37.991307,
+      "lon": -1.136023
+    },
+    {
+      "number": "41078",
+      "locality": "MADRID",
+      "province": "MADRID",
+      "municipality": "Madrid",
+      "outlet": "97495",
+      "decimos": 9,
+      "lat": 40.437371,
+      "lon": -3.639563
+    },
+    {
+      "number": "41078",
+      "locality": "SANTA CRUZ DE LA ZARZA",
+      "province": "TOLEDO",
+      "municipality": "Santa Cruz de la Zarza",
+      "outlet": "77640",
+      "decimos": 9,
+      "lat": 39.980909,
+      "lon": -3.188218
+    },
+    {
+      "number": "41078",
+      "locality": "SAGUNTO/SAGUNT",
+      "province": "VALENCIA",
+      "municipality": "Sagunto/Sagunt",
+      "outlet": "80750",
+      "decimos": 9,
+      "lat": 39.671314,
+      "lon": -0.249044
+    },
+    {
+      "number": "94529",
+      "locality": "O GROVE",
+      "province": "PONTEVEDRA",
+      "municipality": "O Grove",
+      "outlet": "87060",
+      "decimos": 150,
+      "lat": 42.494244,
+      "lon": -8.864811
+    },
+    {
+      "number": "63042",
+      "locality": "GETAFE",
+      "province": "MADRID",
+      "municipality": "Getafe",
+      "outlet": "98745",
+      "decimos": 40,
+      "lat": 40.310528,
+      "lon": -3.717586
+    },
+    {
+      "number": "83256",
+      "locality": "MURCIA",
+      "province": "MURCIA",
+      "municipality": "Murcia",
+      "outlet": "53280",
+      "decimos": 40,
+      "lat": 37.990189,
+      "lon": -1.132118
+    },
+    {
+      "number": "94529",
+      "locality": "LEGANÉS",
+      "province": "MADRID",
+      "municipality": "Leganés",
+      "outlet": "99775",
+      "decimos": 100,
+      "lat": 40.334205,
+      "lon": -3.769481
+    },
+    {
+      "number": "94529",
+      "locality": "CARTAGENA",
+      "province": "MURCIA",
+      "municipality": "Cartagena",
+      "outlet": "54685",
+      "decimos": 100,
+      "lat": 37.606502,
+      "lon": -0.987275
+    },
+    {
+      "number": "94529",
+      "locality": "L'OLLERIA",
+      "province": "VALENCIA",
+      "municipality": "L'Olleria",
+      "outlet": "79515",
+      "decimos": 100,
+      "lat": 38.913353,
+      "lon": -0.548389
+    },
+    {
+      "number": "11076",
+      "locality": "PLASENCIA",
+      "province": "CÁCERES",
+      "municipality": "Plasencia",
+      "outlet": "20545",
+      "decimos": 1,
+      "lat": 40.038326,
+      "lon": -6.078583
+    },
+    {
+      "number": "63042",
+      "locality": "MADRID",
+      "province": "MADRID",
+      "municipality": "Madrid",
+      "outlet": "97310",
+      "decimos": 20,
+      "lat": 40.418855,
+      "lon": -3.704807
+    },
+    {
+      "number": "09445",
+      "locality": "L'ESCALA",
+      "province": "GIRONA",
+      "municipality": "l'Escala",
+      "outlet": "33895",
+      "decimos": 60,
+      "lat": 42.125395,
+      "lon": 3.132909
+    },
+    {
+      "number": "42599",
+      "locality": "TALAVERA DE LA REINA",
+      "province": "TOLEDO",
+      "municipality": "Talavera de la Reina",
+      "outlet": "78195",
+      "decimos": 50,
+      "lat": 39.9626,
+      "lon": -4.81843
+    },
+    {
+      "number": "41078",
+      "locality": "L' HOSPITALET DE LLOBREGAT",
+      "province": "BARCELONA",
+      "municipality": "l'Hospitalet de Llobregat",
+      "outlet": "15385",
+      "decimos": 2,
+      "lat": 41.373643,
+      "lon": 2.119976
+    },
+    {
+      "number": "63042",
+      "locality": "RODA (LA)",
+      "province": "ALBACETE",
+      "municipality": "La Roda",
+      "outlet": "01680",
+      "decimos": 10,
+      "lat": 39.205493,
+      "lon": -2.158082
+    },
+    {
+      "number": "63042",
+      "locality": "MADRID",
+      "province": "MADRID",
+      "municipality": "Madrid",
+      "outlet": "97690",
+      "decimos": 10,
+      "lat": 40.472464,
+      "lon": -3.681238
+    },
+    {
+      "number": "63042",
+      "locality": "MADRID",
+      "province": "MADRID",
+      "municipality": "Madrid",
+      "outlet": "95145",
+      "decimos": 10,
+      "lat": 40.393625,
+      "lon": -3.694553
+    },
+    {
+      "number": "63042",
+      "locality": "MADRID",
+      "province": "MADRID",
+      "municipality": "Madrid",
+      "outlet": "95365",
+      "decimos": 10,
+      "lat": 40.418706,
+      "lon": -3.676369
+    },
+    {
+      "number": "63042",
+      "locality": "MÓSTOLES",
+      "province": "MADRID",
+      "municipality": "Móstoles",
+      "outlet": "99365",
+      "decimos": 10,
+      "lat": 40.319155,
+      "lon": -3.862415
+    },
+    {
+      "number": "63042",
+      "locality": "LAS LAGUNAS",
+      "province": "MÁLAGA",
+      "municipality": "Mijas",
+      "outlet": "50010",
+      "decimos": 10,
+      "lat": 36.544667,
+      "lon": -4.632077
+    },
+    {
+      "number": "63042",
+      "locality": "ALAQUÁS",
+      "province": "VALENCIA",
+      "municipality": "Alaquàs",
+      "outlet": "82155",
+      "decimos": 10,
+      "lat": 39.458374,
+      "lon": -0.449605
+    },
+    {
+      "number": "83256",
+      "locality": "MADRID",
+      "province": "MADRID",
+      "municipality": "Madrid",
+      "outlet": "97310",
+      "decimos": 10,
+      "lat": 40.418855,
+      "lon": -3.704807
+    },
+    {
+      "number": "83256",
+      "locality": "TOLEDO",
+      "province": "TOLEDO",
+      "municipality": "Toledo",
+      "outlet": "78825",
+      "decimos": 10,
+      "lat": 39.858925,
+      "lon": -4.022847
+    },
+    {
+      "number": "83256",
+      "locality": "ALFARA DEL PATRIARCA",
+      "province": "VALENCIA",
+      "municipality": "Alfara del Patriarca",
+      "outlet": "81495",
+      "decimos": 10,
+      "lat": 39.544751,
+      "lon": -0.385251
+    },
+    {
+      "number": "63042",
+      "locality": "OURENSE",
+      "province": "OURENSE",
+      "municipality": "Ourense",
+      "outlet": "56015",
+      "decimos": 9,
+      "lat": 42.339643,
+      "lon": -7.86901
+    },
+    {
+      "number": "63042",
+      "locality": "SEDAVÍ",
+      "province": "VALENCIA",
+      "municipality": "Sedaví",
+      "outlet": "81730",
+      "decimos": 9,
+      "lat": 39.425915,
+      "lon": -0.382337
+    },
+    {
+      "number": "83256",
+      "locality": "ELCHE",
+      "province": "ALICANTE",
+      "municipality": "Elche",
+      "outlet": "32175",
+      "decimos": 9,
+      "lat": 38.275833,
+      "lon": -0.703915
+    },
+    {
+      "number": "94529",
+      "locality": "POBRA DO CARAMÍÑAL (A)",
+      "province": "A CORUÑA",
+      "municipality": "A Pobra do Caramiñal",
+      "outlet": "30905",
+      "decimos": 30,
+      "lat": 42.605393,
+      "lon": -8.938467
+    },
+    {
+      "number": "94529",
+      "locality": "SAN SEBASTIAN",
+      "province": "GIPUZKOA",
+      "municipality": "Donostia / San Sebastián",
+      "outlet": "65100",
+      "decimos": 30,
+      "lat": 43.314577,
+      "lon": -1.981177
+    },
+    {
+      "number": "94529",
+      "locality": "MADRID",
+      "province": "MADRID",
+      "municipality": "Madrid",
+      "outlet": "95035",
+      "decimos": 30,
+      "lat": 40.381222,
+      "lon": -3.662213
+    },
+    {
+      "number": "94529",
+      "locality": "MIGUEL ESTEBAN",
+      "province": "TOLEDO",
+      "municipality": "Miguel Esteban",
+      "outlet": "77680",
+      "decimos": 30,
+      "lat": 39.52468,
+      "lon": -3.07528
+    },
+    {
+      "number": "41078",
+      "locality": "MADRID",
+      "province": "MADRID",
+      "municipality": "Madrid",
+      "outlet": "95440",
+      "decimos": 1,
+      "lat": 40.405623,
+      "lon": -3.700994
+    },
+    {
+      "number": "46081",
+      "locality": "MADRID",
+      "province": "MADRID",
+      "municipality": "Madrid",
+      "outlet": "97310",
+      "decimos": 20,
+      "lat": 40.418855,
+      "lon": -3.704807
+    },
+    {
+      "number": "94529",
+      "locality": "MADRID",
+      "province": "MADRID",
+      "municipality": "Madrid",
+      "outlet": "97055",
+      "decimos": 20,
+      "lat": 40.378383,
+      "lon": -3.769091
+    },
+    {
+      "number": "94529",
+      "locality": "ANTEQUERA",
+      "province": "MÁLAGA",
+      "municipality": "Antequera",
+      "outlet": "50845",
+      "decimos": 20,
+      "lat": 37.020603,
+      "lon": -4.565551
+    },
+    {
+      "number": "94529",
+      "locality": "TOLEDO",
+      "province": "TOLEDO",
+      "municipality": "Toledo",
+      "outlet": "78825",
+      "decimos": 20,
+      "lat": 39.858925,
+      "lon": -4.022847
+    },
+    {
+      "number": "09445",
+      "locality": "GRANADILLA DE ABONA",
+      "province": "SANTA CRUZ DE TENERIFE",
+      "municipality": "Granadilla de Abona",
+      "outlet": "68515",
+      "decimos": 15,
+      "lat": 28.073382,
+      "lon": -16.534389
+    },
+    {
+      "number": "09445",
+      "locality": "CÁDIZ",
+      "province": "CÁDIZ",
+      "municipality": "Cádiz",
+      "outlet": "21255",
+      "decimos": 10,
+      "lat": 36.529946,
+      "lon": -6.29319
+    },
+    {
+      "number": "09445",
+      "locality": "LLANÇÀ",
+      "province": "GIRONA",
+      "municipality": "Llançà",
+      "outlet": "33915",
+      "decimos": 10,
+      "lat": 42.363675,
+      "lon": 3.152973
+    },
+    {
+      "number": "46081",
+      "locality": "BARCELONA",
+      "province": "BARCELONA",
+      "municipality": "Barcelona",
+      "outlet": "11335",
+      "decimos": 10,
+      "lat": 41.375862,
+      "lon": 2.14928
+    },
+    {
+      "number": "46081",
+      "locality": "MANISES",
+      "province": "VALENCIA",
+      "municipality": "Manises",
+      "outlet": "81980",
+      "decimos": 10,
+      "lat": 39.489929,
+      "lon": -0.456261
+    },
+    {
+      "number": "46081",
+      "locality": "ZARAGOZA",
+      "province": "ZARAGOZA",
+      "municipality": "Zaragoza",
+      "outlet": "93750",
+      "decimos": 10,
+      "lat": 41.652503,
+      "lon": -0.879491
+    },
+    {
+      "number": "54028",
+      "locality": "REUS",
+      "province": "TARRAGONA",
+      "municipality": "Reus",
+      "outlet": "75930",
+      "decimos": 10,
+      "lat": 41.149596,
+      "lon": 1.105041
+    },
+    {
+      "number": "94529",
+      "locality": "LLANES",
+      "province": "ASTURIAS",
+      "municipality": "Llanes",
+      "outlet": "35110",
+      "decimos": 10,
+      "lat": 43.419472,
+      "lon": -4.754068
+    },
+    {
+      "number": "94529",
+      "locality": "JEREZ DE LA FRONTERA",
+      "province": "CÁDIZ",
+      "municipality": "Jerez de la Frontera",
+      "outlet": "42580",
+      "decimos": 10,
+      "lat": 36.69568,
+      "lon": -6.115438
+    },
+    {
+      "number": "94529",
+      "locality": "CABEZÓN DE LA SAL",
+      "province": "CANTABRIA",
+      "municipality": "Cabezón de la Sal",
+      "outlet": "69395",
+      "decimos": 10,
+      "lat": 43.308476,
+      "lon": -4.237575
+    },
+    {
+      "number": "94529",
+      "locality": "CÓRDOBA",
+      "province": "CÓRDOBA",
+      "municipality": "Cordoba",
+      "outlet": "28525",
+      "decimos": 10,
+      "lat": 37.888126,
+      "lon": -4.781247
+    },
+    {
+      "number": "94529",
+      "locality": "CUENCA",
+      "province": "CUENCA",
+      "municipality": "Cuenca",
+      "outlet": "31655",
+      "decimos": 10,
+      "lat": 40.073318,
+      "lon": -2.136536
+    },
+    {
+      "number": "94529",
+      "locality": "LOURENZÁ",
+      "province": "LUGO",
+      "municipality": "Lourenzá",
+      "outlet": "49235",
+      "decimos": 10,
+      "lat": 43.470662,
+      "lon": -7.298917
+    },
+    {
+      "number": "94529",
+      "locality": "MADRID",
+      "province": "MADRID",
+      "municipality": "Madrid",
+      "outlet": "94265",
+      "decimos": 10,
+      "lat": 40.350363,
+      "lon": -3.705121
+    },
+    {
+      "number": "94529",
+      "locality": "MADRID",
+      "province": "MADRID",
+      "municipality": "Madrid",
+      "outlet": "95030",
+      "decimos": 10,
+      "lat": 40.406568,
+      "lon": -3.689352
+    },
+    {
+      "number": "94529",
+      "locality": "MADRID",
+      "province": "MADRID",
+      "municipality": "Madrid",
+      "outlet": "94935",
+      "decimos": 10,
+      "lat": 40.416306,
+      "lon": -3.70636
+    },
+    {
+      "number": "94529",
+      "locality": "MÁLAGA",
+      "province": "MÁLAGA",
+      "municipality": "Málaga",
+      "outlet": "51745",
+      "decimos": 10,
+      "lat": 36.718494,
+      "lon": -4.422422
+    },
+    {
+      "number": "94529",
+      "locality": "MAZARRÓN",
+      "province": "MURCIA",
+      "municipality": "Mazarrón",
+      "outlet": "53885",
+      "decimos": 10,
+      "lat": 37.599933,
+      "lon": -1.313857
+    },
+    {
+      "number": "94529",
+      "locality": "MURCIA",
+      "province": "MURCIA",
+      "municipality": "Murcia",
+      "outlet": "53175",
+      "decimos": 10,
+      "lat": 37.984055,
+      "lon": -1.132857
+    },
+    {
+      "number": "94529",
+      "locality": "CARBALLIÑO (O)",
+      "province": "OURENSE",
+      "municipality": "O Carballiño",
+      "outlet": "56075",
+      "decimos": 10,
+      "lat": 42.431892,
+      "lon": -8.076648
+    },
+    {
+      "number": "94529",
+      "locality": "LA GUANCHA",
+      "province": "SANTA CRUZ DE TENERIFE",
+      "municipality": "La Guancha",
+      "outlet": "67560",
+      "decimos": 10,
+      "lat": 28.374372,
+      "lon": -16.651987
+    },
+    {
+      "number": "94529",
+      "locality": "SANT CARLES DE LA RÁPITA",
+      "province": "TARRAGONA",
+      "municipality": "Sant Carles de la Ràpita",
+      "outlet": "75870",
+      "decimos": 10,
+      "lat": 40.620245,
+      "lon": 0.59339
+    },
+    {
+      "number": "94529",
+      "locality": "MANISES",
+      "province": "VALENCIA",
+      "municipality": "Manises",
+      "outlet": "81980",
+      "decimos": 10,
+      "lat": 39.489929,
+      "lon": -0.456261
+    },
+    {
+      "number": "09445",
+      "locality": "CASTELLON DE LA PLANA",
+      "province": "CASTELLÓN",
+      "municipality": "Castellón de la Plana/Castelló de la Plana",
+      "outlet": "23080",
+      "decimos": 9,
+      "lat": 39.985504,
+      "lon": -0.036667
+    },
+    {
+      "number": "94529",
+      "locality": "BILBAO",
+      "province": "BIZKAIA",
+      "municipality": "Bilbao",
+      "outlet": "17805",
+      "decimos": 9,
+      "lat": 43.257407,
+      "lon": -2.93559
+    },
+    {
+      "number": "09445",
+      "locality": "BARBATE",
+      "province": "CÁDIZ",
+      "municipality": "Barbate",
+      "outlet": "21495",
+      "decimos": 7,
+      "lat": 36.18689,
+      "lon": -5.916415
+    },
+    {
+      "number": "09445",
+      "locality": "JAVEA",
+      "province": "ALICANTE",
+      "municipality": "Javea",
+      "outlet": "03340",
+      "decimos": 5,
+      "lat": 38.795465,
+      "lon": 0.181081
+    },
+    {
+      "number": "09445",
+      "locality": "LUGO",
+      "province": "LUGO",
+      "municipality": "Lugo",
+      "outlet": "49940",
+      "decimos": 5,
+      "lat": 43.011874,
+      "lon": -7.568412
+    },
+    {
+      "number": "09445",
+      "locality": "TORREMOLINOS",
+      "province": "MÁLAGA",
+      "municipality": "Torremolinos",
+      "outlet": "51945",
+      "decimos": 5,
+      "lat": 36.62249,
+      "lon": -4.494984
+    },
+    {
+      "number": "09445",
+      "locality": "SALAMANCA",
+      "province": "SALAMANCA",
+      "municipality": "Salamanca",
+      "outlet": "64625",
+      "decimos": 5,
+      "lat": 40.962295,
+      "lon": -5.665896
+    },
+    {
+      "number": "09445",
+      "locality": "VINARÓS",
+      "province": "CASTELLÓN",
+      "municipality": "Vinaròs",
+      "outlet": "23840",
+      "decimos": 4,
+      "lat": 40.469343,
+      "lon": 0.472476
+    },
+    {
+      "number": "09445",
+      "locality": "GRANADA",
+      "province": "GRANADA",
+      "municipality": "Granada",
+      "outlet": "37070",
+      "decimos": 4,
+      "lat": 37.176597,
+      "lon": -3.596349
+    },
+    {
+      "number": "09445",
+      "locality": "CIUTADELLA DE MENORCA",
+      "province": "ILLES BALEARS",
+      "municipality": "Ciutadella de Menorca",
+      "outlet": "60650",
+      "decimos": 4,
+      "lat": 39.999463,
+      "lon": 3.835495
+    },
+    {
+      "number": "09445",
+      "locality": "PUERTO DEL CARMEN",
+      "province": "LAS PALMAS",
+      "municipality": "Tías",
+      "outlet": "44830",
+      "decimos": 4,
+      "lat": 28.922618,
+      "lon": -13.64093
+    },
+    {
+      "number": "09445",
+      "locality": "HOYA DEL CAMPO",
+      "province": "MURCIA",
+      "municipality": "Abarán",
+      "outlet": "53735",
+      "decimos": 4,
+      "lat": 38.23928,
+      "lon": -1.337159
+    },
+    {
+      "number": "63042",
+      "locality": "LORCA",
+      "province": "MURCIA",
+      "municipality": "Lorca",
+      "outlet": "54105",
+      "decimos": 1,
+      "lat": 37.634506,
+      "lon": -1.699639
+    },
+    {
+      "number": "63042",
+      "locality": "XINZO DE LIMIA",
+      "province": "OURENSE",
+      "municipality": "Xinzo de Limia",
+      "outlet": "56085",
+      "decimos": 1,
+      "lat": 42.062943,
+      "lon": -7.725703
+    },
+    {
+      "number": "83256",
+      "locality": "ORIHUELA",
+      "province": "ALICANTE",
+      "municipality": "Orihuela",
+      "outlet": "32180",
+      "decimos": 1,
+      "lat": 38.081525,
+      "lon": -0.949134
+    },
+    {
+      "number": "83256",
+      "locality": "MURCIA",
+      "province": "MURCIA",
+      "municipality": "Murcia",
+      "outlet": "53160",
+      "decimos": 1,
+      "lat": 37.97843,
+      "lon": -1.12731
+    },
+    {
+      "number": "09445",
+      "locality": "JERTE",
+      "province": "CÁCERES",
+      "municipality": "Jerte",
+      "outlet": "19920",
+      "decimos": 3,
+      "lat": 40.221762,
+      "lon": -5.753339
+    },
+    {
+      "number": "09445",
+      "locality": "SANCTI PETRI-LA BARROSA",
+      "province": "CÁDIZ",
+      "municipality": "Chiclana de la Frontera",
+      "outlet": "21425",
+      "decimos": 3,
+      "lat": 36.35287,
+      "lon": -6.1659
+    },
+    {
+      "number": "09445",
+      "locality": "GRANADA",
+      "province": "GRANADA",
+      "municipality": "Granada",
+      "outlet": "36345",
+      "decimos": 3,
+      "lat": 37.175698,
+      "lon": -3.597933
+    },
+    {
+      "number": "09445",
+      "locality": "SANXENXO",
+      "province": "PONTEVEDRA",
+      "municipality": "Sanxenxo",
+      "outlet": "86995",
+      "decimos": 3,
+      "lat": 42.400474,
+      "lon": -8.808004
+    },
+    {
+      "number": "09445",
+      "locality": "ESPLUGUES DE LLOBREGAT",
+      "province": "BARCELONA",
+      "municipality": "Esplugues de Llobregat",
+      "outlet": "10725",
+      "decimos": 2,
+      "lat": 41.377036,
+      "lon": 2.098248
+    },
+    {
+      "number": "09445",
+      "locality": "LLIÇÀ DE VALL",
+      "province": "BARCELONA",
+      "municipality": "Lliçà de Vall",
+      "outlet": "13105",
+      "decimos": 2,
+      "lat": 41.588989,
+      "lon": 2.242215
+    },
+    {
+      "number": "09445",
+      "locality": "CARBALLO",
+      "province": "A CORUÑA",
+      "municipality": "Carballo",
+      "outlet": "29490",
+      "decimos": 2,
+      "lat": 43.213106,
+      "lon": -8.690118
+    },
+    {
+      "number": "09445",
+      "locality": "CORUÑA (A)",
+      "province": "A CORUÑA",
+      "municipality": "La Coruña",
+      "outlet": "29975",
+      "decimos": 2,
+      "lat": 43.356841,
+      "lon": -8.404078
+    },
+    {
+      "number": "09445",
+      "locality": "TEROR",
+      "province": "LAS PALMAS",
+      "municipality": "Teror",
+      "outlet": "44115",
+      "decimos": 2,
+      "lat": 28.058921,
+      "lon": -15.548822
+    },
+    {
+      "number": "09445",
+      "locality": "MADRID",
+      "province": "MADRID",
+      "municipality": "Madrid",
+      "outlet": "95575",
+      "decimos": 2,
+      "lat": 40.393474,
+      "lon": -3.76166
+    },
+    {
+      "number": "09445",
+      "locality": "TOLEDO",
+      "province": "TOLEDO",
+      "municipality": "Toledo",
+      "outlet": "78680",
+      "decimos": 2,
+      "lat": 39.865352,
+      "lon": -4.023534
+    },
+    {
+      "number": "09445",
+      "locality": "ASPE",
+      "province": "ALICANTE",
+      "municipality": "Aspe",
+      "outlet": "03735",
+      "decimos": 1,
+      "lat": 38.343259,
+      "lon": -0.764607
+    },
+    {
+      "number": "09445",
+      "locality": "DÈNIA",
+      "province": "ALICANTE",
+      "municipality": "Dénia",
+      "outlet": "03505",
+      "decimos": 1,
+      "lat": 38.839164,
+      "lon": 0.102343
+    },
+    {
+      "number": "09445",
+      "locality": "EL CAMPELLO",
+      "province": "ALICANTE",
+      "municipality": "El Campello",
+      "outlet": "03865",
+      "decimos": 1,
+      "lat": 38.422386,
+      "lon": -0.394992
+    },
+    {
+      "number": "09445",
+      "locality": "TORREVIEJA",
+      "province": "ALICANTE",
+      "municipality": "Torrevieja",
+      "outlet": "32590",
+      "decimos": 1,
+      "lat": 37.991443,
+      "lon": -0.685966
+    },
+    {
+      "number": "09445",
+      "locality": "EL EJIDO",
+      "province": "ALMERÍA",
+      "municipality": "El Ejido",
+      "outlet": "05480",
+      "decimos": 1,
+      "lat": 36.778599,
+      "lon": -2.817619
+    },
+    {
+      "number": "09445",
+      "locality": "HUÉRCAL-OVERA",
+      "province": "ALMERÍA",
+      "municipality": "Huércal-Overa",
+      "outlet": "05785",
+      "decimos": 1,
+      "lat": 37.391503,
+      "lon": -1.945482
+    },
+    {
+      "number": "09445",
+      "locality": "NORIAS (LAS)",
+      "province": "ALMERÍA",
+      "municipality": "El Ejido",
+      "outlet": "05490",
+      "decimos": 1,
+      "lat": 36.757605,
+      "lon": -2.751547
+    },
+    {
+      "number": "09445",
+      "locality": "ROQUETAS DE MAR",
+      "province": "ALMERÍA",
+      "municipality": "Roquetas de Mar",
+      "outlet": "05585",
+      "decimos": 1,
+      "lat": 36.758383,
+      "lon": -2.609034
+    },
+    {
+      "number": "09445",
+      "locality": "OVIEDO",
+      "province": "ASTURIAS",
+      "municipality": "Oviedo",
+      "outlet": "57050",
+      "decimos": 1,
+      "lat": 43.363571,
+      "lon": -5.844506
+    },
+    {
+      "number": "09445",
+      "locality": "ALCONERA",
+      "province": "BADAJOZ",
+      "municipality": "Alconera",
+      "outlet": "08055",
+      "decimos": 1,
+      "lat": 38.399021,
+      "lon": -6.476811
+    },
+    {
+      "number": "09445",
+      "locality": "BARCELONA",
+      "province": "BARCELONA",
+      "municipality": "Barcelona",
+      "outlet": "11335",
+      "decimos": 1,
+      "lat": 41.375862,
+      "lon": 2.14928
+    },
+    {
+      "number": "09445",
+      "locality": "BARCELONA",
+      "province": "BARCELONA",
+      "municipality": "Barcelona",
+      "outlet": "15295",
+      "decimos": 1,
+      "lat": 41.378106,
+      "lon": 2.150068
+    },
+    {
+      "number": "09445",
+      "locality": "EL PRAT DE LLOBREGAT",
+      "province": "BARCELONA",
+      "municipality": "el Prat de Llobregat",
+      "outlet": "12605",
+      "decimos": 1,
+      "lat": 41.32507,
+      "lon": 2.093661
+    },
+    {
+      "number": "09445",
+      "locality": "LEIOA",
+      "province": "BIZKAIA",
+      "municipality": "Leioa",
+      "outlet": "16810",
+      "decimos": 1,
+      "lat": 43.340985,
+      "lon": -2.989663
+    },
+    {
+      "number": "09445",
+      "locality": "PLASENCIA",
+      "province": "CÁCERES",
+      "municipality": "Plasencia",
+      "outlet": "19785",
+      "decimos": 1,
+      "lat": 40.02904,
+      "lon": -6.089243
+    },
+    {
+      "number": "09445",
+      "locality": "PLASENCIA",
+      "province": "CÁCERES",
+      "municipality": "Plasencia",
+      "outlet": "19970",
+      "decimos": 1,
+      "lat": 40.036974,
+      "lon": -6.082264
+    },
+    {
+      "number": "09445",
+      "locality": "PLASENCIA",
+      "province": "CÁCERES",
+      "municipality": "Plasencia",
+      "outlet": "20545",
+      "decimos": 1,
+      "lat": 40.038326,
+      "lon": -6.078583
+    },
+    {
+      "number": "09445",
+      "locality": "JEREZ DE LA FRONTERA",
+      "province": "CÁDIZ",
+      "municipality": "Jerez de la Frontera",
+      "outlet": "42200",
+      "decimos": 1,
+      "lat": 36.692284,
+      "lon": -6.129519
+    },
+    {
+      "number": "09445",
+      "locality": "SAN ROQUE",
+      "province": "CÁDIZ",
+      "municipality": "San Roque",
+      "outlet": "22765",
+      "decimos": 1,
+      "lat": 36.209616,
+      "lon": -5.387183
+    },
+    {
+      "number": "09445",
+      "locality": "ZAHARA DE LOS ATUNES",
+      "province": "CÁDIZ",
+      "municipality": "Barbate",
+      "outlet": "22280",
+      "decimos": 1,
+      "lat": 36.134462,
+      "lon": -5.843765
+    },
+    {
+      "number": "09445",
+      "locality": "CABEZÓN DE LA SAL",
+      "province": "CANTABRIA",
+      "municipality": "Cabezón de la Sal",
+      "outlet": "69395",
+      "decimos": 1,
+      "lat": 43.308476,
+      "lon": -4.237575
+    },
+    {
+      "number": "09445",
+      "locality": "ALCOCEBER",
+      "province": "CASTELLÓN",
+      "municipality": "Alcalà de Xivert",
+      "outlet": "23620",
+      "decimos": 1,
+      "lat": 40.245388,
+      "lon": 0.277191
+    },
+    {
+      "number": "09445",
+      "locality": "CEUTA",
+      "province": "CEUTA",
+      "municipality": "Ceuta",
+      "outlet": "25030",
+      "decimos": 1,
+      "lat": 35.885045,
+      "lon": -5.325987
+    },
+    {
+      "number": "09445",
+      "locality": "VALDEPEÑAS",
+      "province": "CIUDAD REAL",
+      "municipality": "Valdepeñas",
+      "outlet": "26580",
+      "decimos": 1,
+      "lat": 38.763804,
+      "lon": -3.386916
+    },
+    {
+      "number": "09445",
+      "locality": "ESPIEL",
+      "province": "CÓRDOBA",
+      "municipality": "Espiel",
+      "outlet": "27200",
+      "decimos": 1,
+      "lat": 38.188822,
+      "lon": -5.019032
+    },
+    {
+      "number": "09445",
+      "locality": "SAN SEBASTIAN",
+      "province": "GIPUZKOA",
+      "municipality": "Donostia / San Sebastián",
+      "outlet": "65245",
+      "decimos": 1,
+      "lat": 43.323482,
+      "lon": -1.9767
+    },
+    {
+      "number": "09445",
+      "locality": "ZUMAIA",
+      "province": "GIPUZKOA",
+      "municipality": "Zumaia",
+      "outlet": "66950",
+      "decimos": 1,
+      "lat": 43.294169,
+      "lon": -2.256421
+    },
+    {
+      "number": "09445",
+      "locality": "SALOBREÑA",
+      "province": "GRANADA",
+      "municipality": "Salobreña",
+      "outlet": "36895",
+      "decimos": 1,
+      "lat": 36.746159,
+      "lon": -3.586192
+    },
+    {
+      "number": "09445",
+      "locality": "SALOBREÑA",
+      "province": "GRANADA",
+      "municipality": "Salobreña",
+      "outlet": "36960",
+      "decimos": 1,
+      "lat": 36.740947,
+      "lon": -3.585873
+    },
+    {
+      "number": "09445",
+      "locality": "PALMA DE MALLORCA",
+      "province": "ILLES BALEARS",
+      "municipality": "Palma de Mallorca",
+      "outlet": "61185",
+      "decimos": 1,
+      "lat": 39.53647,
+      "lon": 2.716856
+    },
+    {
+      "number": "09445",
+      "locality": "POLLENÇA",
+      "province": "ILLES BALEARS",
+      "municipality": "Pollença",
+      "outlet": "60205",
+      "decimos": 1,
+      "lat": 39.87805,
+      "lon": 3.016247
+    },
+    {
+      "number": "09445",
+      "locality": "JAÉN",
+      "province": "JAÉN",
+      "municipality": "Jaén",
+      "outlet": "41500",
+      "decimos": 1,
+      "lat": 37.770772,
+      "lon": -3.794044
+    },
+    {
+      "number": "09445",
+      "locality": "ÚBEDA",
+      "province": "JAÉN",
+      "municipality": "Úbeda",
+      "outlet": "41745",
+      "decimos": 1,
+      "lat": 38.011524,
+      "lon": -3.375393
+    },
+    {
+      "number": "09445",
+      "locality": "EZCARAY",
+      "province": "LA RIOJA",
+      "municipality": "Ezcaray",
+      "outlet": "48120",
+      "decimos": 1,
+      "lat": 42.323841,
+      "lon": -3.014715
+    },
+    {
+      "number": "09445",
+      "locality": "ARRECIFE",
+      "province": "LAS PALMAS",
+      "municipality": "Arrecife",
+      "outlet": "44825",
+      "decimos": 1,
+      "lat": 28.967989,
+      "lon": -13.547259
+    },
+    {
+      "number": "09445",
+      "locality": "INCIO (O)",
+      "province": "LUGO",
+      "municipality": "O Incio",
+      "outlet": "49565",
+      "decimos": 1,
+      "lat": 42.656014,
+      "lon": -7.364175
+    },
+    {
+      "number": "09445",
+      "locality": "MADRID",
+      "province": "MADRID",
+      "municipality": "Madrid",
+      "outlet": "94365",
+      "decimos": 1,
+      "lat": 40.434545,
+      "lon": -3.719369
+    },
+    {
+      "number": "09445",
+      "locality": "SAN LORENZO DEL ESCORIAL",
+      "province": "MADRID",
+      "municipality": "San Lorenzo de El Escorial",
+      "outlet": "99240",
+      "decimos": 1,
+      "lat": 40.591392,
+      "lon": -4.146543
+    },
+    {
+      "number": "09445",
+      "locality": "VALDEMORO",
+      "province": "MADRID",
+      "municipality": "Valdemoro",
+      "outlet": "96455",
+      "decimos": 1,
+      "lat": 40.192953,
+      "lon": -3.684175
+    },
+    {
+      "number": "09445",
+      "locality": "MÁLAGA",
+      "province": "MÁLAGA",
+      "municipality": "Málaga",
+      "outlet": "51580",
+      "decimos": 1,
+      "lat": 36.690452,
+      "lon": -4.453307
+    },
+    {
+      "number": "09445",
+      "locality": "LORCA",
+      "province": "MURCIA",
+      "municipality": "Lorca",
+      "outlet": "54105",
+      "decimos": 1,
+      "lat": 37.634506,
+      "lon": -1.699639
+    },
+    {
+      "number": "09445",
+      "locality": "LOS NAREJOS",
+      "province": "MURCIA",
+      "municipality": "Los Alcázares",
+      "outlet": "54455",
+      "decimos": 1,
+      "lat": 37.754515,
+      "lon": -0.843953
+    },
+    {
+      "number": "09445",
+      "locality": "SAN JAVIER",
+      "province": "MURCIA",
+      "municipality": "San Javier",
+      "outlet": "54460",
+      "decimos": 1,
+      "lat": 37.820001,
+      "lon": -0.813027
+    },
+    {
+      "number": "09445",
+      "locality": "SAN PEDRO DEL PINATAR",
+      "province": "MURCIA",
+      "municipality": "San Pedro del Pinatar",
+      "outlet": "53945",
+      "decimos": 1,
+      "lat": 37.833812,
+      "lon": -0.792306
+    },
+    {
+      "number": "09445",
+      "locality": "PAMPLONA",
+      "province": "NAVARRA",
+      "municipality": "Pamplona",
+      "outlet": "63190",
+      "decimos": 1,
+      "lat": 42.803855,
+      "lon": -1.644685
+    },
+    {
+      "number": "09445",
+      "locality": "OURENSE",
+      "province": "OURENSE",
+      "municipality": "Ourense",
+      "outlet": "56015",
+      "decimos": 1,
+      "lat": 42.339643,
+      "lon": -7.86901
+    },
+    {
+      "number": "09445",
+      "locality": "OURENSE",
+      "province": "OURENSE",
+      "municipality": "Ourense",
+      "outlet": "56145",
+      "decimos": 1,
+      "lat": 42.34833,
+      "lon": -7.869716
+    },
+    {
+      "number": "09445",
+      "locality": "CAMBADOS",
+      "province": "PONTEVEDRA",
+      "municipality": "Cambados",
+      "outlet": "86920",
+      "decimos": 1,
+      "lat": 42.514893,
+      "lon": -8.815556
+    },
+    {
+      "number": "09445",
+      "locality": "ILLA DE AROUSA (A)",
+      "province": "PONTEVEDRA",
+      "municipality": "A Illa de Arousa",
+      "outlet": "86875",
+      "decimos": 1,
+      "lat": 42.562138,
+      "lon": -8.870375
+    },
+    {
+      "number": "09445",
+      "locality": "O PORRIÑO",
+      "province": "PONTEVEDRA",
+      "municipality": "O Porriño",
+      "outlet": "86205",
+      "decimos": 1,
+      "lat": 42.162295,
+      "lon": -8.621319
+    },
+    {
+      "number": "09445",
+      "locality": "SALVATERRA DE MIÑO",
+      "province": "PONTEVEDRA",
+      "municipality": "Salvaterra de Miño",
+      "outlet": "86005",
+      "decimos": 1,
+      "lat": 42.081315,
+      "lon": -8.498053
+    },
+    {
+      "number": "09445",
+      "locality": "TOMIÑO",
+      "province": "PONTEVEDRA",
+      "municipality": "Tomiño",
+      "outlet": "86160",
+      "decimos": 1,
+      "lat": 41.992157,
+      "lon": -8.743487
+    },
+    {
+      "number": "09445",
+      "locality": "VIGO",
+      "province": "PONTEVEDRA",
+      "municipality": "Vigo",
+      "outlet": "87790",
+      "decimos": 1,
+      "lat": 42.23792,
+      "lon": -8.725726
+    },
+    {
+      "number": "09445",
+      "locality": "SALAMANCA",
+      "province": "SALAMANCA",
+      "municipality": "Salamanca",
+      "outlet": "64645",
+      "decimos": 1,
+      "lat": 40.965442,
+      "lon": -5.652985
+    },
+    {
+      "number": "09445",
+      "locality": "CANTIMPALOS",
+      "province": "SEGOVIA",
+      "municipality": "Cantimpalos",
+      "outlet": "70145",
+      "decimos": 1,
+      "lat": 41.075033,
+      "lon": -4.159061
+    },
+    {
+      "number": "09445",
+      "locality": "CANDELARIA",
+      "province": "SANTA CRUZ DE TENERIFE",
+      "municipality": "Candelaria",
+      "outlet": "67770",
+      "decimos": 1,
+      "lat": 28.351853,
+      "lon": -16.370566
+    },
+    {
+      "number": "09445",
+      "locality": "ESPERANZA (LA)",
+      "province": "SANTA CRUZ DE TENERIFE",
+      "municipality": "El Rosario",
+      "outlet": "68165",
+      "decimos": 1,
+      "lat": 28.451701,
+      "lon": -16.364984
+    },
+    {
+      "number": "09445",
+      "locality": "SANTA CRUZ DE LA PALMA",
+      "province": "SANTA CRUZ DE TENERIFE",
+      "municipality": "Santa Cruz de la Palma",
+      "outlet": "67100",
+      "decimos": 1,
+      "lat": 28.68494,
+      "lon": -17.765094
+    },
+    {
+      "number": "09445",
+      "locality": "TOLEDO",
+      "province": "TOLEDO",
+      "municipality": "Toledo",
+      "outlet": "78825",
+      "decimos": 1,
+      "lat": 39.858925,
+      "lon": -4.022847
+    },
+    {
+      "number": "09445",
+      "locality": "TOLEDO",
+      "province": "TOLEDO",
+      "municipality": "Toledo",
+      "outlet": "78540",
+      "decimos": 1,
+      "lat": 39.856817,
+      "lon": -4.029596
+    },
+    {
+      "number": "09445",
+      "locality": "ALAGUÁS",
+      "province": "VALENCIA",
+      "municipality": "Alacuás",
+      "outlet": "82155",
+      "decimos": 1,
+      "lat": 39.458374,
+      "lon": -0.449605
+    },
+    {
+      "number": "09445",
+      "locality": "ALFAFAR",
+      "province": "VALENCIA",
+      "municipality": "Alfafar",
+      "outlet": "81680",
+      "decimos": 1,
+      "lat": 39.421939,
+      "lon": -0.386464
+    },
+    {
+      "number": "09445",
+      "locality": "EL PUERTO DE SAGUNTO",
+      "province": "VALENCIA",
+      "municipality": "Sagunto/Sagunt",
+      "outlet": "80610",
+      "decimos": 1,
+      "lat": 39.66668,
+      "lon": -0.233377
+    },
+    {
+      "number": "09445",
+      "locality": "GANDIA",
+      "province": "VALENCIA",
+      "municipality": "Gandia",
+      "outlet": "79240",
+      "decimos": 1,
+      "lat": 38.993227,
+      "lon": -0.161582
+    },
+    {
+      "number": "09445",
+      "locality": "MANISES",
+      "province": "VALENCIA",
+      "municipality": "Manises",
+      "outlet": "81980",
+      "decimos": 1,
+      "lat": 39.489929,
+      "lon": -0.456261
+    },
+    {
+      "number": "09445",
+      "locality": "MISLATA",
+      "province": "VALENCIA",
+      "municipality": "Mislata",
+      "outlet": "82130",
+      "decimos": 1,
+      "lat": 39.474001,
+      "lon": -0.416681
+    },
+    {
+      "number": "09445",
+      "locality": "OLIVA",
+      "province": "VALENCIA",
+      "municipality": "Oliva",
+      "outlet": "79120",
+      "decimos": 1,
+      "lat": 38.921704,
+      "lon": -0.117967
+    },
+    {
+      "number": "09445",
+      "locality": "TAVERNES BLANQUES",
+      "province": "VALENCIA",
+      "municipality": "Tavernes Blanques",
+      "outlet": "81435",
+      "decimos": 1,
+      "lat": 39.506523,
+      "lon": -0.366073
+    },
+    {
+      "number": "09445",
+      "locality": "VALENCIA",
+      "province": "VALENCIA",
+      "municipality": "Valencia",
+      "outlet": "82700",
+      "decimos": 1,
+      "lat": 39.455634,
+      "lon": -0.366806
+    },
+    {
+      "number": "09445",
+      "locality": "VALENCIA",
+      "province": "VALENCIA",
+      "municipality": "Valencia",
+      "outlet": "83780",
+      "decimos": 1,
+      "lat": 39.473024,
+      "lon": -0.353721
+    },
+    {
+      "number": "09445",
+      "locality": "XÁTIVA",
+      "province": "VALENCIA",
+      "municipality": "Xàtiva",
+      "outlet": "79680",
+      "decimos": 1,
+      "lat": 38.989932,
+      "lon": -0.522431
+    },
+    {
+      "number": "09445",
+      "locality": "ZAMORA",
+      "province": "ZAMORA",
+      "municipality": "Zamora",
+      "outlet": "91460",
+      "decimos": 1,
+      "lat": 41.514557,
+      "lon": -5.739544
+    },
+    {
+      "number": "94529",
+      "locality": "BILBAO",
+      "province": "BIZKAIA",
+      "municipality": "Bilbao",
+      "outlet": "17640",
+      "decimos": 1,
+      "lat": 43.250341,
+      "lon": -2.946542
+    }
+  ]
+}
