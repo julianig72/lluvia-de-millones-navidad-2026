@@ -458,6 +458,9 @@
     .number-zoom button:disabled { opacity: .45; cursor: default; }
     .number-zoom button:focus-visible, .number-scroll:focus-visible { outline: 3px solid #0071e3; outline-offset: 2px; }
     .number-zoom output { min-width: 4em; color: #6e6e73; font-size: .82rem; text-align: center; font-variant-numeric: tabular-nums; }
+    .number-range { margin: 10px 0 0; color: #515154; font-size: .8rem; font-variant-numeric: tabular-nums; }
+    .number-scale circle[data-number] { cursor: pointer; }
+    .number-scale circle[data-number]:focus-visible { outline: none; stroke: #1d1d1f; stroke-width: 3; }
     .number-scroll { overflow-x: auto; }
     .number-scroll-hint { color: #6e6e73; font-size: .75rem; }
     .number-scale { display: block; max-width: none; max-height: none; }
@@ -841,6 +844,12 @@
       }
       return { exact, before, after };
     }
+    function numberScaleRange(number, initialLeft, initialRight, zoomIndex) {
+      if (zoomIndex >= 0) return { left: initialLeft, right: initialRight };
+      const span = Math.min(99999, (initialRight - initialLeft) * 4 ** -zoomIndex);
+      const left = Math.max(0, Math.min(number - span / 2, 99999 - span));
+      return { left, right: left + span };
+    }
     function renderNumberNeighborhood(number) {
       const { exact, before, after } = numberNeighborhood(number);
       const points = [...before.map(row => ({ row })), { number, target: true, row: exact }, ...after.map(row => ({ row }))];
@@ -859,48 +868,82 @@
         <button type="button" class="number-zoom-out" aria-label="Alejar escala">− Alejar</button>
         <output class="number-zoom-level" aria-live="polite"></output>
         <button type="button" class="number-zoom-in" aria-label="Acercar escala">+ Acercar</button>
+        <button type="button" class="number-zoom-all">Ver todo · 00000–99999</button>
         <button type="button" class="number-zoom-reset">Restablecer escala</button>
-      </div><p class="number-scroll-hint">Premio bruto por décimo. Desliza la escala horizontalmente para ver todos los números.</p>
-        <div class="number-scroll" tabindex="0" aria-label="Escala numérica desplazable"></div><ul class="number-breakdown">${cards}</ul>`;
+      </div><p class="number-range" role="status"></p><p class="number-scroll-hint">Premio bruto por décimo. Aleja para incorporar más números; pulsa un punto para explorar su entorno. Desliza horizontalmente al acercar.</p>
+        <div class="number-scroll" tabindex="0" aria-label="Escala numérica desplazable"></div><p class="number-scroll-hint">Detalle del número consultado y sus vecinos más próximos:</p><ul class="number-breakdown">${cards}</ul>`;
       const scroll = numberOutput.querySelector(".number-scroll");
       const zoomIn = numberOutput.querySelector(".number-zoom-in");
       const zoomOut = numberOutput.querySelector(".number-zoom-out");
       const zoomLevel = numberOutput.querySelector(".number-zoom-level");
+      const rangeLabel = numberOutput.querySelector(".number-range");
       const zoomSteps = [1, 1.5, 2.25, 3.375, 5.0625, 7.59375];
+      const globalZoomIndex = -Math.ceil(Math.log(99999 / (right - left)) / Math.log(4));
       let zoomIndex = 0, width = 0;
       function drawScale(anchor) {
-        width = Math.round(Math.max(690, scroll.clientWidth) * zoomSteps[zoomIndex]);
-        const position = value => 60 + (value - left) / Math.max(1, right - left) * (width - 120);
+        const range = numberScaleRange(number, left, right, zoomIndex);
+        width = Math.round(zoomIndex < 0 ? Math.max(300, scroll.clientWidth) : Math.max(690, scroll.clientWidth) * zoomSteps[zoomIndex]);
+        const position = value => 60 + (value - range.left) / Math.max(1, range.right - range.left) * (width - 120);
+        let visible = points;
+        if (zoomIndex < 0) {
+          visible = catalogue.filter(row => row[0] >= range.left && row[0] <= range.right && row.slice(1).some(([kind]) => kind !== "r"))
+            .map(row => ({ number: row[0], row, target: row[0] === number }));
+          if (!visible.some(point => point.target)) visible.push({ number, row: exact, target: true });
+          visible.sort((a, b) => a.number - b.number);
+        }
+        const total = point => point.row ? point.row.slice(1).reduce((sum, item) => sum + item[1], 0) : 0;
         const lanes = [[], [], [], [], []];
         const labelRows = [160, 260, 90, 330, 20];
-        const slots = points.map(point => {
-          const x = position(point.number);
-          const lane = lanes.findIndex(used => used.every(previous => Math.abs(previous - x) >= 110));
+        const labels = new Map();
+        const prioritized = [...visible].sort((a, b) => Number(b.target) - Number(a.target) || total(b) - total(a) || a.number - b.number);
+        for (const point of prioritized) {
+          if (labels.size >= Math.max(5, Math.floor(width / 100))) break;
+          const x = position(point.number), lane = lanes.findIndex(used => used.every(previous => Math.abs(previous - x) >= 110));
+          if (lane < 0) continue;
           lanes[lane].push(x);
-          const labelY = labelRows[lane];
-          const endY = labelY < 215 ? labelY + 48 : labelY - 18;
+          labels.set(point.number, labelRows[lane]);
+        }
+        const slots = visible.map(point => {
+          const x = position(point.number), labelY = labels.get(point.number);
           const distance = Math.abs(point.number - number);
-          const prize = point.row ? money(point.row.slice(1).reduce((sum, item) => sum + item[1], 0)) : "Sin premio";
-          return `<line x1="${x}" y1="215" x2="${x}" y2="${endY}" stroke="${point.target ? "#0071e3" : "#b9c9d0"}" stroke-width="1.5"></line>
-            <circle cx="${x}" cy="215" r="${point.target ? 7 : 5}" fill="${point.target ? "#0071e3" : "#3e98a3"}"><title>${formatNumber(point.number)} · ${prize} por décimo</title></circle>
+          const amount = total(point), prize = point.row ? money(amount) : "Sin premio";
+          const stem = zoomIndex < 0 ? `<line x1="${x}" y1="215" x2="${x}" y2="${215 - Math.max(5, 100 * Math.sqrt(amount / 400000))}" stroke="#3e98a3" stroke-opacity=".45"></line>` : "";
+          const circle = `<circle data-number="${point.number}" cx="${x}" cy="215" r="${point.target ? 7 : labelY === undefined ? 1.5 : 5}" fill="${point.target ? "#0071e3" : "#3e98a3"}" role="button" tabindex="${labelY === undefined ? -1 : 0}" aria-label="${formatNumber(point.number)}: ${prize} por décimo"><title>${formatNumber(point.number)} · ${prize} por décimo</title></circle>`;
+          if (labelY === undefined) return stem + circle;
+          const endY = labelY < 215 ? labelY + 48 : labelY - 18;
+          return `${stem}<line x1="${x}" y1="215" x2="${x}" y2="${endY}" stroke="${point.target ? "#0071e3" : "#b9c9d0"}" stroke-width="1.5"></line>${circle}
             <text x="${x}" y="${labelY}" text-anchor="middle" class="number-value${point.target ? " number-target" : ""}">${formatNumber(point.number)}</text>
             <text x="${x}" y="${labelY + 22}" text-anchor="middle" class="number-prize">${prize}</text>
             <text x="${x}" y="${labelY + 42}" text-anchor="middle">${point.target ? "Tu número" : `A ${new Intl.NumberFormat("es-ES").format(distance)}`}</text>`;
         }).join("");
-        scroll.innerHTML = `<svg class="number-scale" width="${width}" height="385" viewBox="0 0 ${width} 385" role="img" aria-label="Escala numérica lineal y premios brutos por décimo"><line x1="60" y1="215" x2="${width - 60}" y2="215" stroke="#cfdee3" stroke-width="6" stroke-linecap="round"></line>${slots}</svg>`;
-        zoomOut.disabled = zoomIndex === 0;
+        const globalView = range.left === 0 && range.right === 99999;
+        scroll.innerHTML = `<svg class="number-scale" width="${width}" height="425" viewBox="0 0 ${width} 425" role="group" aria-label="Escala numérica lineal y premios brutos por décimo"><line x1="60" y1="215" x2="${width - 60}" y2="215" stroke="#cfdee3" stroke-width="6" stroke-linecap="round"></line>${slots}<text x="60" y="410" text-anchor="middle">${formatNumber(Math.ceil(range.left))}</text><text x="${width - 60}" y="410" text-anchor="middle">${formatNumber(Math.floor(range.right))}</text></svg>`;
+        zoomOut.disabled = globalView;
         zoomIn.disabled = zoomIndex === zoomSteps.length - 1;
-        zoomLevel.textContent = `${Math.round(zoomSteps[zoomIndex] * 100)} %`;
+        zoomLevel.textContent = zoomIndex < 0 ? (globalView ? "Global" : `÷ ${4 ** -zoomIndex}`) : `${Math.round(zoomSteps[zoomIndex] * 100)} %`;
+        rangeLabel.textContent = `${globalView ? "Toda la distribución" : "Intervalo visible"}: ${formatNumber(Math.ceil(range.left))}–${formatNumber(Math.floor(range.right))} · ${new Intl.NumberFormat("es-ES").format(visible.filter(point => point.row?.slice(1).some(([kind]) => kind !== "r")).length)} números premiados, sin reintegros exclusivos.`;
         scroll.scrollLeft = (anchor === undefined ? position(number) : 60 + anchor * (width - 120)) - scroll.clientWidth / 2;
       }
       function changeZoom(next) {
         const anchor = (scroll.scrollLeft + scroll.clientWidth / 2 - 60) / (width - 120);
+        const previous = zoomIndex;
         zoomIndex = next;
-        drawScale(Math.max(0, Math.min(1, anchor)));
+        drawScale(previous < 0 || next < 0 ? undefined : Math.max(0, Math.min(1, anchor)));
       }
       zoomIn.addEventListener("click", () => changeZoom(zoomIndex + 1));
       zoomOut.addEventListener("click", () => changeZoom(zoomIndex - 1));
+      numberOutput.querySelector(".number-zoom-all").addEventListener("click", () => { zoomIndex = globalZoomIndex; drawScale(); });
       numberOutput.querySelector(".number-zoom-reset").addEventListener("click", () => { zoomIndex = 0; drawScale(); });
+      function selectPoint(event) {
+        const point = event.target.closest("circle[data-number]");
+        if (!point) return;
+        if (event.type === "keydown" && event.key !== "Enter" && event.key !== " ") return;
+        event.preventDefault();
+        numberInput.value = formatNumber(Number(point.dataset.number));
+        renderNumberNeighborhood(Number(point.dataset.number));
+      }
+      scroll.addEventListener("click", selectPoint);
+      scroll.addEventListener("keydown", selectPoint);
       drawScale();
       numberMessage.textContent = exact ? `${formatNumber(number)} tiene premio: ${money(exact.slice(1).reduce((sum, item) => sum + item[1], 0))} brutos por décimo.` : `${formatNumber(number)} no figura como premiado en la lista oficial.`;
     }

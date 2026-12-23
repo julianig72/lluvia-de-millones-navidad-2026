@@ -1,5 +1,6 @@
 import functools
 import http.server
+import json
 import sys
 import threading
 import unittest
@@ -51,6 +52,38 @@ class ScaleZoomTest(unittest.TestCase):
                                                        prize_height, delta=1)
                                 page.locator(".number-zoom-out").click()
                                 self.assertAlmostEqual(svg.bounding_box()["width"], old_width, delta=1)
+                                self.assertFalse(page.locator(".number-zoom-out").is_disabled())
+                                page.locator(".number-zoom-out").click()
+                                self.assertGreater(page.locator(".number-scale circle").count(), 5)
+                                for _ in range(10):
+                                    if page.locator(".number-zoom-out").is_disabled():
+                                        break
+                                    page.locator(".number-zoom-out").click()
+                                self.assertIn("00000–99999", page.locator(".number-range").inner_text())
+                                self.assertTrue(page.locator(".number-zoom-out").is_disabled())
+                                records = json.loads((Path(__file__).resolve().parents[1] / "assets" / "prize-catalog.json").read_text(encoding="utf-8"))["records"]
+                                eligible = [row for row in records if any(kind != "r" for kind, _ in row[1:])]
+                                shown = page.locator(".number-scale circle").evaluate_all(
+                                    "(nodes)=>nodes.map(n=>Number(n.dataset.number))")
+                                self.assertEqual(shown, [row[0] for row in eligible])
+                                self.assertLessEqual(svg.bounding_box()["width"], page.locator(".number-scroll").bounding_box()["width"] + 1)
+                                first, last = eligible[0][0], eligible[-1][0]
+                                self.assertAlmostEqual((centers()[-1] - centers()[0]) / (svg.bounding_box()["width"] - 120),
+                                                       (last - first) / 99999, places=5)
+                                page.locator('.number-scale circle[data-number="65539"]').focus()
+                                page.keyboard.press("Enter")
+                                self.assertEqual(page.locator("#numberInput").input_value(), "65539")
+                                self.assertIn("50.000", page.locator(".number-target + .number-prize").text_content())
+                                for number in ["0", "99999"]:
+                                    page.locator("#numberInput").fill(number)
+                                    page.locator("#numberSubmit").click()
+                                    page.locator(".number-zoom-all").click()
+                                    self.assertIn("00000–99999", page.locator(".number-range").inner_text())
+                                    self.assertEqual(page.locator(".number-scale circle").count(), len(eligible) + 1)
+                                    self.assertEqual(page.locator(f'.number-scale circle[data-number="{number}"]').count(), 1)
+                                    page.locator(".number-zoom-reset").click()
+                                    self.assertIn("100", page.locator(".number-zoom-level").inner_text())
+                                    self.assertFalse(page.locator(".number-zoom-out").is_disabled())
                                 self.assertTrue(page.evaluate("document.documentElement.scrollWidth <= window.innerWidth"))
                             finally:
                                 page.close()
