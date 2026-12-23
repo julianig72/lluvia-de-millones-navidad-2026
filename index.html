@@ -185,7 +185,7 @@
       overflow: hidden;
     }
 
-    #map, .number-scale { display: block; width: 100%; height: auto; max-height: 570px; }
+    #map { display: block; width: 100%; height: auto; max-height: 570px; }
     .map-land { fill: #20394c; stroke: #6a8292; stroke-width: 1.5; stroke-linejoin: round; }
     .map-shore { fill: none; stroke: #a7c0c8; stroke-width: .8; opacity: .44; }
     .inset-label { fill: #a7b3c5; font-size: 11px; letter-spacing: .08em; }
@@ -406,11 +406,11 @@
     .marker:focus-visible { outline: none; }
     .marker:focus-visible .marker-core { stroke: #fff; stroke-width: 4; }
     .legend { margin-top: 17px; color: #e7eff1; font-size: .75rem; align-items: center; }
-    .heat-scale { width: min(230px, 45vw); background: linear-gradient(90deg, #5688db, #43c4dd, #50c78e, #f3df63, #f39046, #eb5852, #cc3c6d); }
+    .heat-scale { width: min(230px, 45vw); background: linear-gradient(90deg, #2864ff, #00cdff, #00e17d, #ffe100, #ff8700, #ff2d32, #eb0096); }
     .map-note { color: #bdcdd1; line-height: 1.6; }
     .map-status { margin: 0 0 14px; color: #d3e2e8; font-size: .78rem; }
     .map-status[role="alert"] { color: #ffb9ad; }
-    .map-controls { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+    .map-controls { position: absolute; z-index: 800; top: 12px; left: 12px; display: flex; flex-wrap: wrap; gap: 6px; margin: 0; max-width: calc(100% - 24px); padding: 5px; background: #102a38eb; border-radius: 12px; box-shadow: 0 3px 14px #0004; }
     .map-controls button {
       min-width: 40px; min-height: 40px; padding: 6px 12px; border: 1px solid #718a95;
       border-radius: 10px; background: #294453; color: #fff; cursor: pointer;
@@ -429,8 +429,9 @@
     }
     .canary-caption { position: absolute; z-index: 1000; top: 5px; left: 6px; padding: 2px 6px; border-radius: 5px; color: #1d1d1f; background: #ffffffe8; font-size: .68rem; font-weight: 700; pointer-events: none; }
     .leaflet-container { font-family: inherit; background: #d7e4e6; }
+    .leaflet-container .leaflet-tile-pane { filter: grayscale(1) invert(1) brightness(.8) contrast(1.05); }
     .leaflet-container svg { max-height: none; }
-    .leaflet-container .map-weather { position: absolute; inset: 0; z-index: 390; pointer-events: none; opacity: .7; }
+    .leaflet-container .map-weather { position: absolute; inset: 0; z-index: 390; pointer-events: none; }
     .map-credit { margin: 8px 0 0; color: #bdcdd1; font-size: .72rem; }
     .map-credit a { color: #d5f0ff; }
     .map-help { margin: 0 0 10px; color: #bdcdd1; font-size: .75rem; }
@@ -453,21 +454,35 @@
     .number-message { min-height: 1.5em; margin: 12px 0; color: #515154; }
     .number-message.error { color: #a12621; }
     .number-zoom { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 16px; }
-    .number-zoom button { min-width: 40px; min-height: 40px; padding: 6px 12px; border: 1px solid #d2d2d7; border-radius: 10px; background: #f5f5f7; color: #1d1d1f; cursor: pointer; }
+    .number-zoom button { min-width: 44px; min-height: 44px; padding: 8px 14px; border: 1px solid #0071e3; border-radius: 10px; background: #eaf3ff; color: #0056ad; cursor: pointer; font-weight: 600; }
     .number-zoom button:disabled { opacity: .45; cursor: default; }
     .number-zoom button:focus-visible, .number-scroll:focus-visible { outline: 3px solid #0071e3; outline-offset: 2px; }
     .number-zoom output { min-width: 4em; color: #6e6e73; font-size: .82rem; text-align: center; font-variant-numeric: tabular-nums; }
     .number-scroll { overflow-x: auto; }
     .number-scroll-hint { color: #6e6e73; font-size: .75rem; }
-    .number-scale { max-width: none; max-height: none; }
+    .number-scale { display: block; max-width: none; max-height: none; }
     .number-scale text { font-family: inherit; fill: #515154; font-size: 13px; }
     .number-scale .number-value { fill: #1d1d1f; font-size: 18px; font-weight: 700; }
     .number-scale .number-target { fill: #0071e3; }
-    .number-scale .number-prize { fill: #276f78; font-weight: 700; }
+    .number-scale .number-prize { fill: #0056ad; font-size: 15px; font-weight: 750; }
     .number-breakdown { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 9px; margin: 12px 0 0; padding: 0; list-style: none; }
     .number-breakdown li { padding: 12px; border-radius: 12px; background: #f5f5f7; font-size: .83rem; }
     .number-breakdown strong { display: block; font-size: .95rem; }
     .number-footnote { color: #6e6e73; font-size: .78rem; }
+    .locality-intro, .locality-status { color: #6e6e73; font-size: .8rem; }
+    .locality-search { display: grid; gap: 6px; margin: 16px 0 10px; font-size: .8rem; font-weight: 600; }
+    .locality-search input { width: 100%; min-width: 0; min-height: 44px; padding: 9px 11px; border: 1px solid #d2d2d7; border-radius: 10px; background: #f5f5f7; font: inherit; }
+    .locality-choice { display: block; width: 100%; padding: 13px 3px; border: 0; border-bottom: 1px solid #e8e8ed; color: #1d1d1f; background: transparent; text-align: left; cursor: pointer; font: inherit; }
+    .locality-choice:hover { background: #f5f8fc; }
+    .locality-choice:focus-visible, .locality-search input:focus-visible { outline: 3px solid #0071e3; outline-offset: -2px; }
+    .locality-choice strong { display: block; font-size: .88rem; }
+    .locality-choice small { display: block; margin-top: 3px; color: #6e6e73; font-size: .72rem; }
+    .locality-amount { display: block; margin-top: 5px; color: #0056ad; font-size: 1.05rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .locality-bar { display: block; height: 4px; margin-top: 8px; border-radius: 4px; background: #edf0f5; overflow: hidden; }
+    .locality-bar i { display: block; height: 100%; background: #0071e3; }
+    .locality-total { margin: 16px 0 0; padding: 12px; border-radius: 12px; background: #f5f5f7; }
+    .locality-total strong { display: block; font-size: 1.3rem; letter-spacing: -.03em; }
+    .locality-total span { color: #6e6e73; font-size: .73rem; }
 
     @media (max-width: 920px) {
       .layout { grid-template-columns: 1fr; }
@@ -529,13 +544,13 @@
           </select>
         </div>
         <p class="map-status" id="mapStatus" role="status">Cargando cantidades consignadas por población…</p>
-        <div class="map-controls" aria-label="Controles del mapa">
-          <button type="button" id="zoomIn" aria-label="Acercar mapa">＋</button>
-          <button type="button" id="zoomOut" aria-label="Alejar mapa">−</button>
-          <button type="button" id="zoomReset">Restablecer mapa</button>
-        </div>
         <p class="map-help" id="mapHelp">Arrastra para desplazar, pellizca para ampliar o usa Ctrl y la rueda. El recuadro muestra Canarias; usa los botones o el teclado para navegar.</p>
         <div class="map-wrap" id="mapWrap">
+          <div class="map-controls" role="group" aria-label="Controles del mapa">
+            <button type="button" id="zoomIn" aria-label="Acercar mapa">＋</button>
+            <button type="button" id="zoomOut" aria-label="Alejar mapa">−</button>
+            <button type="button" id="zoomReset" aria-label="Restablecer mapa">Vista inicial</button>
+          </div>
           <div id="interactiveMap" role="application" aria-label="Mapa interactivo de España" aria-describedby="mapHelp"></div>
           <div id="canaryMap" role="application" aria-label="Mapa interactivo de Canarias" aria-describedby="mapHelp"><span class="canary-caption">Canarias</span></div>
           <svg id="map" viewBox="0 0 760 510" tabindex="0" role="group" aria-label="Mapa interactivo de España con localidades que recibieron premios" aria-describedby="mapHelp">
@@ -569,15 +584,21 @@
           <span>Menor importe</span><span class="heat-scale" aria-hidden="true"></span><span>Mayor importe</span>
           <div class="scale-labels"><span>6.000 €</span><span>600.000 €</span><span>20 M€</span><span>600 M€+</span></div>
         </div>
-        <p class="map-note">Intensidad = suma de décimos consignados × premio por décimo de cada número. Más décimos o premios de mayor importe generan más intensidad. Las zonas cercanas se acumulan visualmente; al acercarse mucho, el calor se atenúa para revelar el detalle del mapa. Las cantidades son potenciales: no descuentan devoluciones ni acreditan ventas efectivas.</p>
+        <p class="map-note">Importe potencial = décimos consignados × premio por décimo. A igual zoom, el área de cada mancha aislada es proporcional al importe de la localidad: el doble de importe ocupa el doble de área. Los colores muestran la acumulación de las zonas cercanas; sus superficies pueden solaparse. Al acercarse mucho, el calor se atenúa para revelar el detalle del mapa. Las cantidades no descuentan devoluciones ni acreditan ventas efectivas.</p>
       </section>
 
       <aside class="panel" aria-labelledby="results-title">
         <div class="panel-head">
-          <h2 id="results-title">Premios publicados</h2>
-          <a class="source-link" href="https://www.loteriasyapuestas.es/es/loteria-nacional" target="_blank" rel="noopener noreferrer">Abrir SELAE ↗</a>
+          <h2 id="results-title">Explora las localidades</h2>
         </div>
-        <div class="results" id="results"></div>
+        <p class="locality-intro">Busca una localidad o descubre dónde se concentra el importe. Pulsa una para acercarte y ver sus números.</p>
+        <label class="locality-search">Buscar localidad o provincia
+          <input type="search" id="localitySearch" placeholder="Ej. Madrid, Cádiz…" autocomplete="off" disabled>
+        </label>
+        <div class="locality-total"><strong id="localityTotal">—</strong><span>importe potencial del filtro del mapa</span></div>
+        <p class="locality-status" id="localityStatus" role="status">Cargando localidades…</p>
+        <div class="results" id="results" aria-label="Localidades por importe potencial"></div>
+        <p class="locality-intro">Barras proporcionales al importe de la primera localidad mostrada. Consignaciones, no ventas confirmadas.</p>
       </aside>
     </div>
 
@@ -586,7 +607,7 @@
       <p class="number-intro">Descubre los dos números premiados inmediatamente anteriores y los dos posteriores, sin contar los que solo tienen reintegro. La distancia es numérica, no geográfica ni una comparación de cifras.</p>
       <form class="number-form" id="numberForm" novalidate>
         <label class="number-field">Número de lotería
-          <input id="numberInput" type="text" inputmode="numeric" autocomplete="off" maxlength="20" placeholder="Ej. 00076">
+          <input id="numberInput" type="text" inputmode="numeric" autocomplete="off" maxlength="20" value="11076" placeholder="Ej. 00076">
         </label>
         <button id="numberSubmit" type="submit" disabled>Explorar número</button>
       </form>
@@ -750,6 +771,7 @@
     const results = document.getElementById("results");
     const provinceResults = new Map();
     const cityResults = new Map();
+    const localityMarkers = new Map();
     const missingCities = new Set();
     let heatPoints = [];
     let heatFrame = 0;
@@ -799,7 +821,7 @@
       if (components !== 15304 || total !== 1400000) throw new Error("el catálogo no supera la comprobación de integridad");
       catalogue = data.records;
       numberSubmit.disabled = false;
-      numberMessage.textContent = "Lista oficial cargada. Introduce entre una y cinco cifras.";
+      renderNumberNeighborhood(11076);
     }
 
     function numberNeighborhood(number) {
@@ -834,9 +856,9 @@
         return `<li><strong>${title}</strong>${money(total)} por décimo<br>${point.row.slice(1).map(([kind, amount]) => `${componentLabels[kind]}: ${money(amount)}`).join(" · ")}</li>`;
       }).join("");
       numberOutput.innerHTML = `<div class="number-zoom" role="group" aria-label="Zoom de la escala numérica">
-        <button type="button" class="number-zoom-out" aria-label="Alejar escala">−</button>
+        <button type="button" class="number-zoom-out" aria-label="Alejar escala">− Alejar</button>
         <output class="number-zoom-level" aria-live="polite"></output>
-        <button type="button" class="number-zoom-in" aria-label="Acercar escala">+</button>
+        <button type="button" class="number-zoom-in" aria-label="Acercar escala">+ Acercar</button>
         <button type="button" class="number-zoom-reset">Restablecer escala</button>
       </div><p class="number-scroll-hint">Premio bruto por décimo. Desliza la escala horizontalmente para ver todos los números.</p>
         <div class="number-scroll" tabindex="0" aria-label="Escala numérica desplazable"></div><ul class="number-breakdown">${cards}</ul>`;
@@ -850,20 +872,20 @@
         width = Math.round(Math.max(690, scroll.clientWidth) * zoomSteps[zoomIndex]);
         const position = value => 60 + (value - left) / Math.max(1, right - left) * (width - 120);
         const lanes = [[], [], [], [], []];
-        const labelRows = [170, 260, 100, 330, 30];
+        const labelRows = [160, 260, 90, 330, 20];
         const slots = points.map(point => {
           const x = position(point.number);
           const lane = lanes.findIndex(used => used.every(previous => Math.abs(previous - x) >= 110));
           lanes[lane].push(x);
           const labelY = labelRows[lane];
-          const endY = labelY < 215 ? labelY + 44 : labelY - 18;
+          const endY = labelY < 215 ? labelY + 48 : labelY - 18;
           const distance = Math.abs(point.number - number);
           const prize = point.row ? money(point.row.slice(1).reduce((sum, item) => sum + item[1], 0)) : "Sin premio";
           return `<line x1="${x}" y1="215" x2="${x}" y2="${endY}" stroke="${point.target ? "#0071e3" : "#b9c9d0"}" stroke-width="1.5"></line>
             <circle cx="${x}" cy="215" r="${point.target ? 7 : 5}" fill="${point.target ? "#0071e3" : "#3e98a3"}"><title>${formatNumber(point.number)} · ${prize} por décimo</title></circle>
             <text x="${x}" y="${labelY}" text-anchor="middle" class="number-value${point.target ? " number-target" : ""}">${formatNumber(point.number)}</text>
-            <text x="${x}" y="${labelY + 18}" text-anchor="middle" class="number-prize">${prize}</text>
-            <text x="${x}" y="${labelY + 36}" text-anchor="middle">${point.target ? "Tu número" : `A ${new Intl.NumberFormat("es-ES").format(distance)}`}</text>`;
+            <text x="${x}" y="${labelY + 22}" text-anchor="middle" class="number-prize">${prize}</text>
+            <text x="${x}" y="${labelY + 42}" text-anchor="middle">${point.target ? "Tu número" : `A ${new Intl.NumberFormat("es-ES").format(distance)}`}</text>`;
         }).join("");
         scroll.innerHTML = `<svg class="number-scale" width="${width}" height="385" viewBox="0 0 ${width} 385" role="img" aria-label="Escala numérica lineal y premios brutos por décimo"><line x1="60" y1="215" x2="${width - 60}" y2="215" stroke="#cfdee3" stroke-width="6" stroke-linecap="round"></line>${slots}</svg>`;
         zoomOut.disabled = zoomIndex === 0;
@@ -1007,9 +1029,14 @@
       tip.style.top = `${y}px`;
     }
 
+    function heatSigma(amount) {
+      return 22 * Math.sqrt(amount / 200000000) * Math.SQRT1_2;
+    }
+
     function paintHeat(canvas, points) {
       const { width, height } = canvas;
       const field = new Float32Array(width * height);
+      const coverage = new Float32Array(width * height);
       for (const { centerX, centerY, amount, sigma } of points) {
         const radius = Math.ceil(sigma * 4.2);
         const left = Math.max(0, Math.floor(centerX - radius)), right = Math.min(width - 1, Math.ceil(centerX + radius));
@@ -1020,25 +1047,29 @@
             const along = (dx * 0.94 - dy * 0.34) / (sigma * 1.4);
             const across = (dx * 0.34 + dy * 0.94) / (sigma * 0.8);
             const distance = along ** 2 + across ** 2;
-            if (distance <= 9) field[py * width + px] += amount * Math.exp(-distance / 2);
+            if (distance <= 9) {
+              const index = py * width + px;
+              field[index] += amount * Math.exp(-distance / 2);
+              coverage[index] = Math.max(coverage[index], Math.min(1, (9 - distance) * 3));
+            }
           }
         }
       }
       const context = canvas.getContext("2d");
       const image = context.createImageData(width, height);
       const levels = [
-        [1000, [86, 136, 219]], [6000, [67, 196, 221]], [60000, [80, 199, 142]],
-        [600000, [146, 207, 100]], [6000000, [243, 223, 99]], [20000000, [243, 144, 70]],
-        [80000000, [235, 88, 82]], [600000000, [204, 60, 109]]
+        [1000, [40, 100, 255]], [6000, [0, 205, 255]], [60000, [0, 225, 125]],
+        [600000, [165, 240, 35]], [6000000, [255, 225, 0]], [20000000, [255, 135, 0]],
+        [80000000, [255, 45, 50]], [600000000, [235, 0, 150]]
       ];
       for (let i = 0; i < field.length; i++) {
-        if (field[i] < levels[0][0]) continue;
+        if (!coverage[i]) continue;
         let level = 0;
         while (level < levels.length - 1 && field[i] >= levels[level + 1][0]) level++;
         for (let channel = 0; channel < 3; channel++) {
           image.data[i * 4 + channel] = levels[level][1][channel];
         }
-        image.data[i * 4 + 3] = 210 * Math.min(1, field[i] / 6000);
+        image.data[i * 4 + 3] = 245 * coverage[i];
       }
       context.putImageData(image, 0, 0);
     }
@@ -1054,7 +1085,7 @@
       canvas.height = height;
       paintHeat(canvas, points.map(({ x, y, amount }) => ({
         centerX: (x - originX) * resolution, centerY: (y - originY) * resolution, amount,
-        sigma: (7 + 16 * Math.min(1, amount / 200000000) ** 0.4) * Math.SQRT1_2 * resolution
+        sigma: heatSigma(amount) * resolution
       })));
       heatLayer.setAttribute("x", originX);
       heatLayer.setAttribute("y", originY);
@@ -1076,7 +1107,7 @@
       let points = [], frame = 0;
       function redraw() {
         frame = 0;
-        const opacity = Math.max(0, Math.min(.7, (11 - leafletMap.getZoom()) * .175));
+        const opacity = Math.max(0, Math.min(1, (12 - leafletMap.getZoom()) * .25));
         canvas.style.opacity = opacity;
         if (!opacity) return;
         const size = leafletMap.getSize();
@@ -1091,7 +1122,7 @@
         paintHeat(canvas, points.map(({ lat, lon, amount }) => {
           const point = leafletMap.latLngToContainerPoint([lat, lon]);
           return { centerX: point.x * ratio, centerY: point.y * ratio, amount,
-            sigma: (7 + 16 * Math.min(1, amount / 200000000) ** 0.4) * Math.SQRT1_2 * pixelsPerDegree / 48 * ratio };
+            sigma: heatSigma(amount) * pixelsPerDegree / 48 * ratio };
         }));
       }
       function schedule() {
@@ -1111,8 +1142,8 @@
       const mainlandBounds = [[35.8, -9.6], [43.9, 4.5]];
       const canaryBounds = [[27.5, -18.5], [29.5, -13.1]];
       const maps = [
-        L.map("interactiveMap", { zoomControl: false, attributionControl: false, scrollWheelZoom: false, zoomAnimation: false }).fitBounds(mainlandBounds),
-        L.map("canaryMap", { zoomControl: false, attributionControl: false, scrollWheelZoom: false, zoomAnimation: false }).fitBounds(canaryBounds)
+        L.map("interactiveMap", { zoomControl: false, attributionControl: false, scrollWheelZoom: false, zoomAnimation: false, zoomSnap: .25 }).fitBounds(mainlandBounds),
+        L.map("canaryMap", { zoomControl: false, attributionControl: false, scrollWheelZoom: false, zoomAnimation: false, zoomSnap: .25 }).fitBounds(canaryBounds)
       ];
       for (const leafletMap of maps) {
         const tiles = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
@@ -1143,6 +1174,7 @@
     function renderInteractiveMap() {
       const selected = filter.value;
       const points = [];
+      localityMarkers.clear();
       for (const layer of interactiveLayers) layer.markers.clearLayers();
       for (const city of cityResults.values()) {
         const matches = city.prizes.filter(prize => selected === "all" || prize.category === selected);
@@ -1151,9 +1183,10 @@
         points.push({ lat: city.lat, lon: city.lon, amount });
         for (const layer of interactiveLayers) {
           const marker = L.circleMarker([city.lat, city.lon], {
-            radius: Math.max(3, Math.min(12, Math.sqrt(amount) * .0007)),
+            radius: Math.max(2.5, Math.min(7, Math.sqrt(amount) * .0007)),
             color: "#163f4e", weight: 1.3, fillColor: "#fff", fillOpacity: .95
           }).addTo(layer.markers);
+          if (layer.map === interactiveMap) localityMarkers.set(city, marker);
           marker.bindPopup(`<strong>${city.name}</strong><br>${money(amount)} potenciales<br>${new Intl.NumberFormat("es-ES").format(decimos)} décimos consignados · ${matches.length} números<br>${matches.map(p => `${p.number}: ${city.decimosByNumber[p.number]} décimos · ${p.label}`).join("<br>")}<br><small>Consignación, no venta confirmada. Puede haber devoluciones.</small>`);
           const element = marker.getElement();
           if (element) {
@@ -1186,6 +1219,7 @@
         const radius = Math.sqrt(amount) * 0.0007;
         const group = document.createElementNS(svgNS, "g");
         group.setAttribute("class", "marker");
+        group.dataset.city = id;
         group.setAttribute("tabindex", "0");
         group.setAttribute("role", "button");
         group.setAttribute("aria-label", `${city.name}: ${new Intl.NumberFormat("es-ES").format(amount)} euros potenciales, ${decimos} décimos consignados, ${shown.length} números distintos`);
@@ -1208,16 +1242,54 @@
     }
 
     function renderResults() {
+      if (!cityResults.size) return;
       const selected = filter.value;
-      const displayed = prizes.filter(p => selected === "all" || p.category === selected);
-      results.innerHTML = displayed.map(p => {
-        const names = p.provinces.map(id => provinces[id]?.name).filter(Boolean);
-        const provinceText = p.pending
-          ? '<p class="prize-provinces pending">Pendiente: SELAE aún no muestra el número.</p>'
-          : `<p class="prize-provinces">${names.join(" · ")}</p><details class="localities"><summary>Ver localidades oficiales</summary><p>${p.locations.split("|").join(" · ")}</p></details>`;
-        const provinceLabel = names.length === 1 ? "provincia" : "provincias";
-        return `<article class="prize"><div class="prize-top"><div><div class="prize-title">${p.label}</div><div class="prize-number">${p.number}</div></div><div class="prize-count">${p.pending ? "pendiente" : `${names.length} ${provinceLabel}`}</div></div>${provinceText}</article>`;
-      }).join("");
+      const search = document.getElementById("localitySearch");
+      search.disabled = false;
+      const query = normalizeLocation(search.value);
+      const localities = [...cityResults.entries()].flatMap(([id, city]) => {
+        const matches = city.prizes.filter(prize => selected === "all" || prize.category === selected);
+        return matches.length ? [{ id, city, matches, ...cityTotals(city, matches) }] : [];
+      }).sort((a, b) => b.amount - a.amount || a.city.name.localeCompare(b.city.name, "es"));
+      const found = localities.filter(({ city }) => normalizeLocation(`${city.name} ${city.province}`).includes(query));
+      const displayed = found.slice(0, 8);
+      document.getElementById("localityTotal").textContent = money(localities.reduce((sum, item) => sum + item.amount, 0));
+      document.getElementById("localityStatus").textContent = found.length
+        ? `${displayed.length} de ${found.length} localidades · ordenadas por importe potencial`
+        : "No hay localidades para esta búsqueda y categoría.";
+      results.replaceChildren();
+      for (const item of displayed) {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "locality-choice";
+        const name = document.createElement("strong");
+        name.textContent = item.city.name;
+        const details = document.createElement("small");
+        details.textContent = `${item.city.province} · ${new Intl.NumberFormat("es-ES").format(item.decimos)} décimos · ${item.matches.length} números`;
+        const amount = document.createElement("span");
+        amount.className = "locality-amount";
+        amount.textContent = money(item.amount);
+        const bar = document.createElement("span");
+        bar.className = "locality-bar";
+        bar.setAttribute("aria-hidden", "true");
+        const fill = document.createElement("i");
+        fill.style.width = `${item.amount / displayed[0].amount * 100}%`;
+        bar.append(fill);
+        button.append(name, details, amount, bar);
+        button.addEventListener("click", () => {
+          if (interactiveMap) {
+            interactiveMap.setView([item.city.lat, item.city.lon], Math.max(9, interactiveMap.getZoom()), { animate: false });
+            localityMarkers.get(item.city)?.openPopup();
+          } else {
+            const point = markerPosition(item.city);
+            setViewport(4, 380 - point.x * 4, 255 - point.y * 4);
+            const marker = [...markers.children].find(element => element.dataset.city === item.id);
+            marker.focus({ preventScroll: true });
+          }
+          document.getElementById("mapWrap").scrollIntoView({ block: "center", behavior: "auto" });
+        });
+        results.append(button);
+      }
     }
 
     function updateSummary() {
@@ -1344,7 +1416,7 @@
     new ResizeObserver(() => { if (heatPoints.length) scheduleHeat(); }).observe(map);
 
     filter.addEventListener("change", () => { renderMap(); renderResults(); });
-    renderResults();
+    document.getElementById("localitySearch").addEventListener("input", renderResults);
     loadConsignments().then(() => {
       try {
         if (!setupInteractiveMap()) throw new Error("Leaflet no está disponible");
@@ -1360,12 +1432,14 @@
       }
       updateSummary();
       renderMap();
+      renderResults();
     }).catch(error => {
       console.error("No se pudieron cargar las cantidades consignadas", error);
       const status = document.getElementById("mapStatus");
       status.setAttribute("role", "alert");
       status.textContent = `No se puede calcular la intensidad: ${error.message}. Recarga la página para reintentar.`;
       filter.disabled = true;
+      document.getElementById("localityStatus").textContent = "Localidades no disponibles: no se pudieron cargar las consignaciones.";
     });
   </script>
 </body>
